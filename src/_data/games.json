@@ -1,537 +1,5 @@
 [
   {
-    "id": 409937,
-    "slug": "beyblade-x-evobattle-digital-beybooster-vol-dot-10",
-    "title": "Beyblade X Evobattle: Digital Beybooster Vol.10",
-    "url": "https://www.igdb.com/games/beyblade-x-evobattle-digital-beybooster-vol-dot-10",
-    "releaseDate": "2026-12-20",
-    "price": "TBD",
-    "platforms": [
-      "Switch"
-    ],
-    "genres": [],
-    "hype": 0,
-    "cover": null,
-    "color": "teal",
-    "summary": null,
-    "youtubeId": null,
-    "developers": [],
-    "publishers": [],
-    "themes": [],
-    "gameModes": [],
-    "playerPerspectives": [],
-    "franchises": [],
-    "collections": [],
-    "engine": [],
-    "alternativeNames": [],
-    "releases": [
-      {
-        "date": "Dec 20, 2026",
-        "platform": "Nintendo Switch",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [],
-    "similarGames": []
-  },
-  {
-    "id": 409939,
-    "slug": "beyblade-x-evobattle-digital-beybooster-vol-dot-9",
-    "title": "Beyblade X Evobattle: Digital Beybooster Vol.9",
-    "url": "https://www.igdb.com/games/beyblade-x-evobattle-digital-beybooster-vol-dot-9",
-    "releaseDate": "2026-12-20",
-    "price": "TBD",
-    "platforms": [
-      "Switch"
-    ],
-    "genres": [],
-    "hype": 0,
-    "cover": null,
-    "color": "coral",
-    "summary": null,
-    "youtubeId": null,
-    "developers": [],
-    "publishers": [],
-    "themes": [],
-    "gameModes": [],
-    "playerPerspectives": [],
-    "franchises": [],
-    "collections": [],
-    "engine": [],
-    "alternativeNames": [],
-    "releases": [
-      {
-        "date": "Dec 20, 2026",
-        "platform": "Nintendo Switch",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [],
-    "similarGames": []
-  },
-  {
-    "id": 431475,
-    "slug": "hold-the-line--3",
-    "title": "Hold the Line",
-    "url": "https://www.igdb.com/games/hold-the-line--3",
-    "releaseDate": "2026-12-20",
-    "price": "TBD",
-    "platforms": [
-      "PC"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Strategy",
-      "Turn-based strategy (TBS)",
-      "Tactical"
-    ],
-    "hype": 1,
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgtt.jpg",
-    "color": "purple",
-    "summary": "Hold the Line is a turn-based tactical MMORPG set in the fantasy world of Ythar. Players pick a hero class and explore six kingdoms, each with its own cities, dungeons and bosses, building equipment and a class skill tree while joining guilds for PvP, trading and events alongside other players.",
-    "youtubeId": null,
-    "developers": [
-      "OMG: Only Man Games"
-    ],
-    "publishers": [
-      "OMG: Only Man Games"
-    ],
-    "themes": [
-      "Fantasy",
-      "Historical",
-      "Open world"
-    ],
-    "gameModes": [
-      "Massively Multiplayer Online (MMO)"
-    ],
-    "playerPerspectives": [
-      "Bird view / Isometric"
-    ],
-    "franchises": [],
-    "collections": [
-      "RPG"
-    ],
-    "engine": [
-      "Custom Engine"
-    ],
-    "alternativeNames": [
-      "HTL"
-    ],
-    "releases": [
-      {
-        "date": "Dec 20, 2026",
-        "platform": "PC (Microsoft Windows)",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [
-      {
-        "language": "English",
-        "audio": true,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Russian",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Spanish (Spain)",
-        "audio": true,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Chinese (Simplified)",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Portuguese (Portugal)",
-        "audio": true,
-        "subtitles": true,
-        "interface": false
-      },
-      {
-        "language": "Italian",
-        "audio": true,
-        "subtitles": false,
-        "interface": false
-      },
-      {
-        "language": "Portuguese (Brazil)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      }
-    ],
-    "similarGames": [
-      {
-        "name": "Raid: Shadow Legends",
-        "genres": [
-          "Role-playing (RPG)",
-          "Strategy",
-          "Turn-based strategy (TBS)"
-        ],
-        "rating": 2.9
-      },
-      {
-        "name": "Freedom Force vs. The 3rd Reich",
-        "genres": [
-          "Role-playing (RPG)",
-          "Strategy",
-          "Tactical"
-        ],
-        "rating": 8.9
-      },
-      {
-        "name": "Dota Underlords",
-        "genres": [
-          "Role-playing (RPG)",
-          "Strategy",
-          "Tactical",
-          "Card & Board Game"
-        ],
-        "rating": 6.4
-      },
-      {
-        "name": "Mighty Party",
-        "genres": [
-          "Real Time Strategy (RTS)",
-          "Role-playing (RPG)",
-          "Strategy",
-          "Turn-based strategy (TBS)",
-          "Tactical",
-          "Adventure",
-          "Card & Board Game"
-        ],
-        "rating": null
-      },
-      {
-        "name": "I am not a Monster",
-        "genres": [
-          "Role-playing (RPG)",
-          "Strategy",
-          "Turn-based strategy (TBS)",
-          "Tactical",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Lost Eidolons: Veil of the Witch",
-        "genres": [
-          "Role-playing (RPG)",
-          "Strategy",
-          "Turn-based strategy (TBS)",
-          "Tactical",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "King Arthur: Knight's Tale",
-        "genres": [
-          "Role-playing (RPG)",
-          "Strategy",
-          "Turn-based strategy (TBS)"
-        ],
-        "rating": 8
-      },
-      {
-        "name": "Summoners War: Sky Arena",
-        "genres": [
-          "Role-playing (RPG)",
-          "Strategy",
-          "Turn-based strategy (TBS)"
-        ],
-        "rating": 7.1
-      },
-      {
-        "name": "Territorial.io",
-        "genres": [
-          "Strategy"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Etherlords",
-        "genres": [
-          "Role-playing (RPG)",
-          "Strategy",
-          "Turn-based strategy (TBS)",
-          "Card & Board Game"
-        ],
-        "rating": 6.7
-      }
-    ]
-  },
-  {
-    "id": 433733,
-    "slug": "1000-000-zombies",
-    "title": "1,000,000 Zombies",
-    "url": "https://www.igdb.com/games/1000-000-zombies",
-    "releaseDate": "2026-12-20",
-    "price": "TBD",
-    "platforms": [
-      "PC"
-    ],
-    "genres": [
-      "Shooter",
-      "Indie"
-    ],
-    "hype": 0,
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw6d.jpg",
-    "color": "amber",
-    "summary": "1,000,000 Zombies is a first-person shooter set on a small planet populated by exactly one million zombies. Playing solo or in online co-op for up to four players, the goal is to clear the entire planet. The zombies never attack; each kill earns gold that is spent on ten progressively more powerful weapons, from a stick to an orbital strike, along with weapon upgrades and robots that clear areas automatically.",
-    "youtubeId": null,
-    "developers": [
-      "Nihat Temel"
-    ],
-    "publishers": [
-      "Nihat Temel"
-    ],
-    "themes": [
-      "Action",
-      "Science fiction"
-    ],
-    "gameModes": [
-      "Single player",
-      "Multiplayer",
-      "Co-operative"
-    ],
-    "playerPerspectives": [
-      "First person"
-    ],
-    "franchises": [],
-    "collections": [],
-    "engine": [],
-    "alternativeNames": [],
-    "releases": [
-      {
-        "date": "Dec 20, 2026",
-        "platform": "PC (Microsoft Windows)",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [
-      {
-        "language": "English",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "French",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Italian",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "German",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Spanish (Spain)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Chinese (Simplified)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Portuguese (Brazil)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Dutch",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Japanese",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Korean",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Polish",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Hungarian",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Russian",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Thai",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Ukrainian",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Vietnamese",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Czech",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Chinese (Traditional)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Turkish",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      }
-    ],
-    "similarGames": [
-      {
-        "name": "Serious Sam: The First Encounter",
-        "genres": [
-          "Shooter",
-          "Indie"
-        ],
-        "rating": 7.9
-      },
-      {
-        "name": "Sentry",
-        "genres": [
-          "Shooter",
-          "Strategy",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Serious Sam 4",
-        "genres": [
-          "Shooter",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 6.5
-      },
-      {
-        "name": "Starship Troopers: Extermination",
-        "genres": [
-          "Shooter",
-          "Indie"
-        ],
-        "rating": 6.3
-      },
-      {
-        "name": "Moros Protocol",
-        "genres": [
-          "Shooter",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Red Eclipse",
-        "genres": [
-          "Shooter",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Unfortunate Spacemen",
-        "genres": [
-          "Shooter",
-          "Strategy",
-          "Indie"
-        ],
-        "rating": 6.3
-      },
-      {
-        "name": "One-Armed Robber",
-        "genres": [
-          "Shooter",
-          "Simulator",
-          "Strategy",
-          "Indie"
-        ],
-        "rating": 6
-      },
-      {
-        "name": "Bigfoot",
-        "genres": [
-          "Shooter",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 5.6
-      },
-      {
-        "name": "Pavlov VR",
-        "genres": [
-          "Shooter",
-          "Indie"
-        ],
-        "rating": 8.1
-      }
-    ]
-  },
-  {
     "id": 110125,
     "slug": "mike-goes-on-hike",
     "title": "Mike Goes on Hike",
@@ -548,7 +16,7 @@
     ],
     "hype": 1,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coderh.jpg",
-    "color": "pink",
+    "color": "teal",
     "summary": "Become a real tourist in Mike Goes on Hike! Amazing wild landscapes, inexpressible atmosphere of hiking and important vital lessons are waiting for you. Go all the way to the end to fulfill the request of your beloved grandfather.",
     "youtubeId": null,
     "developers": [
@@ -826,7 +294,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9w8j.jpg",
-    "color": "blue",
+    "color": "coral",
     "summary": "Catch 48 unique fish and complete collections in a relaxing fishing game. Explore different locations, use various baits and rods, and enjoy a peaceful angling experience.",
     "youtubeId": null,
     "developers": [
@@ -1042,7 +510,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coadwc.jpg",
-    "color": "teal",
+    "color": "purple",
     "summary": "Jump, build, and survive! Guide a goofy donkey through endless loops with card-based paths and unpredictable challenges.",
     "youtubeId": null,
     "developers": [
@@ -1338,7 +806,7 @@
     ],
     "hype": 1,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codssb.jpg",
-    "color": "coral",
+    "color": "amber",
     "summary": "You have entered a sealed gold mine, dreaming of a fortune. All you can rely on is your dowsing rod. Is it gold that lies beyond your reaction, or is it......?",
     "youtubeId": null,
     "developers": [
@@ -1496,7 +964,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob5vf.jpg",
-    "color": "purple",
+    "color": "pink",
     "summary": "Morgan finds herself centerstage as the State conducts a witch trial to exorcise itself of one of its most outspoken critics, but she refuses to play the fool in the oncoming torrent of political theater.",
     "youtubeId": null,
     "developers": [
@@ -1645,7 +1113,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4xj.jpg",
-    "color": "amber",
+    "color": "blue",
     "summary": "A roguelite strategy game where you keep the books for the criminal underworld. Take contracts from cartels and sanctioned regimes, route money through 20+ jurisdictions, play the market of sanctioned coins. And don't poke Interpol.",
     "youtubeId": null,
     "developers": [],
@@ -1733,6 +1201,15 @@
         "rating": null
       },
       {
+        "name": "Dictators:No Peace Countryballs",
+        "genres": [
+          "Simulator",
+          "Strategy",
+          "Indie"
+        ],
+        "rating": 4.8
+      },
+      {
         "name": "Territory Idle",
         "genres": [
           "Strategy",
@@ -1793,15 +1270,6 @@
           "Indie"
         ],
         "rating": 5
-      },
-      {
-        "name": "Bronze Age",
-        "genres": [
-          "Simulator",
-          "Strategy",
-          "Indie"
-        ],
-        "rating": 4.7
       }
     ]
   },
@@ -1821,7 +1289,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7om.jpg",
-    "color": "pink",
+    "color": "teal",
     "summary": "Explore a mysterious facility where colors have vanished. Restore the world piece by piece, uncover hidden secrets, and navigate unique environments guided by a sarcastic AI companion in this atmospheric narrative experience.",
     "youtubeId": null,
     "developers": [],
@@ -1993,7 +1461,7 @@
     ],
     "hype": 1,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu19.jpg",
-    "color": "blue",
+    "color": "coral",
     "summary": "Rainbow Tower Defense flips traditional tower defense mechanics on their head by removing direct tower attacks entirely. Instead, the connecting lines drawn between towers act as the primary weapon and line of defense.\n\nBoth towers and monsters possess three primary colors, and linking towers inherits or blends these colors into new hues along the connecting line.\nTo defeat incoming waves, players must strategically match and combine line colors based on elemental and color affinities.",
     "youtubeId": null,
     "developers": [],
@@ -2197,7 +1665,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod35f.jpg",
-    "color": "teal",
+    "color": "purple",
     "summary": "Run a highway station with up to four players. Somebody has to work the pumps, somebody has to stock the shelves, and somebody has to answer for the mess. A first-person co-op management sim about a very long shift.",
     "youtubeId": null,
     "developers": [],
@@ -2461,7 +1929,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3l8.jpg",
-    "color": "coral",
+    "color": "amber",
     "summary": "Legacy of Mind is the first gothic soulslike FPS where nightmares and reality have merged. Face colossal Monarchs that rule over the world overrun by living nightmares. Unlock otherworldy powers hidden within your mind, but with every power unlocked, something in the dark wakes with you...",
     "youtubeId": null,
     "developers": [],
@@ -2604,7 +2072,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod418.jpg",
-    "color": "purple",
+    "color": "pink",
     "summary": "It snowed all night, and the snow is not going anywhere on its own. Clear the yard before the New Year: a shovel, a furnace, warm light in the windows, and no reason to hurry.",
     "youtubeId": null,
     "developers": [
@@ -2882,7 +2350,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4j3.jpg",
-    "color": "amber",
+    "color": "blue",
     "summary": "A casual strategy game. Build your fortress by day and defend it by night.",
     "youtubeId": null,
     "developers": [],
@@ -3129,7 +2597,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod793.jpg",
-    "color": "pink",
+    "color": "teal",
     "summary": "Kill or Be Killed is a fast-paced action combat game where deadly combos and quick thinking decide who survives. Outsmart your opponents, punish their mistakes, and master your next move in multiplayer PvP or sharpen your skills solo against bots.",
     "youtubeId": null,
     "developers": [],
@@ -3264,7 +2732,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codatq.jpg",
-    "color": "blue",
+    "color": "coral",
     "summary": "Cry Wolf is a multiplayer social deduction game inspired by Werewolf, where secret alliances, risky bets, and new roles turn the classic rules upside down. Face 5 to 19 other players over voice chat across varied maps and unmask the wolves before it's too late.",
     "youtubeId": null,
     "developers": [],
@@ -3436,7 +2904,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgdh.jpg",
-    "color": "teal",
+    "color": "purple",
     "summary": "A free online card battler where the sky decides the fight. Plant units at Dawn, let them ripen through the Day, strike before Dusk and bluff through the Night. Five lanes, four phases, one sundial: every card is worth something different at every hour.",
     "youtubeId": null,
     "developers": [
@@ -3670,7 +3138,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwzc.jpg",
-    "color": "coral",
+    "color": "amber",
     "summary": "Card Werewolf: Buzzrow Academy is a single-player roguelite text adventure combining Werewolf-style social deduction, deckbuilding, and a time-loop narrative. Set at a boarding school for content creators, players take on the role of transfer student Minato and debate with up to 14 classmates using word cards—choosing only whether to Pass or Play a card—to identify \"Fallen\" students and uncover the truth behind the repeating morning loop.",
     "youtubeId": null,
     "developers": [],
@@ -3967,7 +3435,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx71.jpg",
-    "color": "purple",
+    "color": "pink",
     "summary": "It's always December in a crooked little town. For 24 days until Christmas Eve, Tim keeps the bakery open, frying koblihy, Czech doughnuts, for its strange regulars, while a tall stranger lingers by the display case at dusk.",
     "youtubeId": null,
     "developers": [],
@@ -4120,7 +3588,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxbo.jpg",
-    "color": "amber",
+    "color": "blue",
     "summary": "A deserter descends into Blackiron, the fortress-foundry where the valley's debtors forge shackles, to bring back one boy and everyone he can. Dark 2D action and stealth: shotgun, cover, parries, traps and four bosses across fifteen floors.",
     "youtubeId": null,
     "developers": [
@@ -4309,7 +3777,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxwt.jpg",
-    "color": "pink",
+    "color": "teal",
     "summary": "A tiny island of jelly heads lives in the corner of your desktop, farming Jelly while you work or study. Complete families, spin the roulette to open boxes and send your Epics through the idle Campaign.",
     "youtubeId": null,
     "developers": [
@@ -4541,7 +4009,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzl6.jpg",
-    "color": "blue",
+    "color": "coral",
     "summary": "A cozy snow-clearing sim set in a blizzard-buried Nordic village. Dig out snowed-in cabins, rescue stranded cats, and unearth ancient coins to upgrade from a humble shovel to crazy items like a flamethrower. Play at your own pace in fully simulated snow.",
     "youtubeId": null,
     "developers": [
@@ -4689,7 +4157,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ndz.jpg",
-    "color": "teal",
+    "color": "purple",
     "summary": "Pop your way to victory in a colorful next generation Bubble Shooter. Perfect for casual and competitive players alike! Compete in a 25 Player Battle Royale, Play VS with friends or go Solo. Customize your Playfield, unleash Power Ups and experience crazy battle events that shake up the game!",
     "youtubeId": null,
     "developers": [
@@ -4897,7 +4365,7 @@
     ],
     "hype": 1,
     "cover": null,
-    "color": "coral",
+    "color": "amber",
     "summary": "Something is wrong on this farm. Shadows and horrors lurk in its corners, waiting as you uncover buried secrets and solve twisted puzzles. Explore lakes, stables, and fields. Wander through mazes and cursed chambers. The unseen are waiting. They have always known you were coming.",
     "youtubeId": null,
     "developers": [],
@@ -5190,7 +4658,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclpq.jpg",
-    "color": "purple",
+    "color": "pink",
     "summary": "A Medieval 4X Deckbuilder. Lead a kingdom as you build your deck to conquer the map and expand your rule. Develop your technology through the middle ages to improve your army of knights and keep your peasants happy. Develop your trade, religion, science, and military to conquer the continent.",
     "youtubeId": null,
     "developers": [
@@ -5504,7 +4972,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa5z0.jpg",
-    "color": "amber",
+    "color": "blue",
     "summary": "A relaxing game where you grow plants and attract creatures as you build your garden. Keep your creatures happy and your plants healthy, find rare variants, and discover the ancient secrets your garden holds - one seed at a time.",
     "youtubeId": null,
     "developers": [
@@ -5651,7 +5119,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocpn8.jpg",
-    "color": "pink",
+    "color": "teal",
     "summary": "The Gastarbeiters is a 1-5 player co-op game about building when the whole world is against you. Raise a house through explosions, assaults, and raging storms. Will you complete the construction and survive?",
     "youtubeId": null,
     "developers": [],
@@ -5856,7 +5324,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod86r.jpg",
-    "color": "blue",
+    "color": "coral",
     "summary": "You live alone. Or so you think. Stream live. Explore your apartment. Talk to your viewers. Everything seems normal… until the little details stop making sense. A first-person psychological horror film about identity, isolation, and the terrifying price of facing the truth.",
     "youtubeId": null,
     "developers": [
@@ -6068,7 +5536,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfcv.jpg",
-    "color": "teal",
+    "color": "purple",
     "summary": "Draft gladiator champions, place them on the sand and watch them fight. Lanternfall is a comic-book roguelite autobattler: forge weapons, roll dice that rewrite the rules of the run, and rebuild a ruined town between bloody nights in the arena.",
     "youtubeId": null,
     "developers": [
@@ -6282,7 +5750,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxq8.jpg",
-    "color": "coral",
+    "color": "amber",
     "summary": "A deep music career tycoon. Start broke in your bedroom, make beats and write hits that blow up worldwide. Negotiate record deals, plan releases and fight 100,000 simulated artists for the #1 spot. Sell out stadiums, build an empire and become a legend, one week at a time.",
     "youtubeId": null,
     "developers": [],
@@ -6499,7 +5967,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codztc.jpg",
-    "color": "purple",
+    "color": "pink",
     "summary": null,
     "youtubeId": null,
     "developers": [],
@@ -6623,7 +6091,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcn3.jpg",
-    "color": "amber",
+    "color": "blue",
     "summary": "Fantasy Wars: Endless Heroes is a turn-based tactical strategy game. You lead a team of mercenaries from different races, each with unique skills. Explore a randomly generated fantasy world, recruit defeated enemies, capture pets, challenge demon lords, or conquer the world step by step.",
     "youtubeId": null,
     "developers": [],
@@ -6804,7 +6272,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzqp.jpg",
-    "color": "pink",
+    "color": "teal",
     "summary": "“Shake” is an action game where players control a slice of salmon and aim to reach the goal.\nThe game features physics-based movement, where the character easily rolls, requiring players to carefully manage jumps, balance, and positioning.\n\nPlayers can use a “freshness” gauge to stick to walls and floors, helping stabilize movement. Mastering both careful control and bold decision-making is key to reaching the goal.",
     "youtubeId": null,
     "developers": [
@@ -6917,6 +6385,14 @@
         "rating": 7.4
       },
       {
+        "name": "Staircase55: A SCP-087 Story",
+        "genres": [
+          "Adventure",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
         "name": "Dialogue Box: The Road Less Traveled",
         "genres": [
           "Platform",
@@ -6944,14 +6420,6 @@
           "Indie"
         ],
         "rating": null
-      },
-      {
-        "name": "Slow Roads",
-        "genres": [
-          "Simulator",
-          "Indie"
-        ],
-        "rating": null
       }
     ]
   },
@@ -6970,7 +6438,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codajo.jpg",
-    "color": "blue",
+    "color": "coral",
     "summary": "A physics-based flight sim with authentic handling: the JASDF's F-2 over a true-to-scale Japan. Train from takeoffs to low-level valley runs, then fly scrambles, formation and refueling, carrier launches and traps, and live-fire air, ground and sea training. VR support is planned.",
     "youtubeId": null,
     "developers": [],
@@ -7141,7 +6609,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwum.jpg",
-    "color": "teal",
+    "color": "purple",
     "summary": "Go undercover as Shrimperman, a renegade detective shrimp, at a crime kingpin's casino table. Grab chips, turn evidence into charges, recruit shady informants and build cases strong enough to bring the whole operation down in this noir roguelike engine builder.",
     "youtubeId": null,
     "developers": [],
@@ -7342,7 +6810,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyci.jpg",
-    "color": "coral",
+    "color": "amber",
     "summary": "Mugkeeper: Tidy Up the Grand Mug Hall! is a cozy first-person collecting and tidying game. Players explore a grand mug hall, pick up scattered mugs, and return them to their shelves to restore a collection of 6,000 mugs across 600 series.",
     "youtubeId": null,
     "developers": [],
@@ -7536,7 +7004,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyyi.jpg",
-    "color": "purple",
+    "color": "pink",
     "summary": "As the king’s greatest warrior, you can slay the undead, but you can’t slay winter. Can you keep your people alive long enough to cure the plague? A 1.3-million word dark fantasy text-based interactive novel.",
     "youtubeId": null,
     "developers": [
@@ -7653,6 +7121,204 @@
     ]
   },
   {
+    "id": 436651,
+    "slug": "ho-ho-oh-no",
+    "title": "Ho Ho Oh No!",
+    "url": "https://www.igdb.com/games/ho-ho-oh-no",
+    "releaseDate": "2026-12-23",
+    "price": "TBD",
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "Simulator",
+      "Indie"
+    ],
+    "hype": 0,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzwh.jpg",
+    "color": "blue",
+    "summary": "Santa is sick in bed and a million children are still waiting for their presents. Take over his workshop, alone or with up to three friends: build toys by hand, wrap them, load the sleds, and turn one creaky workbench into a glowing Christmas factory full of belts and busy elves.",
+    "youtubeId": null,
+    "developers": [],
+    "publishers": [],
+    "themes": [],
+    "gameModes": [
+      "Co-operative"
+    ],
+    "playerPerspectives": [
+      "First person"
+    ],
+    "franchises": [],
+    "collections": [],
+    "engine": [
+      "Unreal Engine 5"
+    ],
+    "alternativeNames": [],
+    "releases": [
+      {
+        "date": "Dec 23, 2026",
+        "platform": "PC (Microsoft Windows)",
+        "region": "Worldwide"
+      }
+    ],
+    "websites": [],
+    "ageRatings": [],
+    "languageSupports": [
+      {
+        "language": "English",
+        "audio": false,
+        "subtitles": true,
+        "interface": true
+      },
+      {
+        "language": "French",
+        "audio": false,
+        "subtitles": true,
+        "interface": true
+      },
+      {
+        "language": "Italian",
+        "audio": false,
+        "subtitles": true,
+        "interface": true
+      },
+      {
+        "language": "German",
+        "audio": false,
+        "subtitles": true,
+        "interface": true
+      },
+      {
+        "language": "Spanish (Spain)",
+        "audio": false,
+        "subtitles": true,
+        "interface": true
+      },
+      {
+        "language": "Chinese (Simplified)",
+        "audio": false,
+        "subtitles": true,
+        "interface": true
+      },
+      {
+        "language": "Japanese",
+        "audio": false,
+        "subtitles": true,
+        "interface": true
+      },
+      {
+        "language": "Korean",
+        "audio": false,
+        "subtitles": true,
+        "interface": true
+      },
+      {
+        "language": "Polish",
+        "audio": false,
+        "subtitles": true,
+        "interface": true
+      },
+      {
+        "language": "Russian",
+        "audio": false,
+        "subtitles": true,
+        "interface": true
+      },
+      {
+        "language": "Turkish",
+        "audio": false,
+        "subtitles": true,
+        "interface": true
+      }
+    ],
+    "similarGames": [
+      {
+        "name": "Deducto",
+        "genres": [
+          "Simulator",
+          "Strategy",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
+        "name": "One-Armed Robber",
+        "genres": [
+          "Shooter",
+          "Simulator",
+          "Strategy",
+          "Indie"
+        ],
+        "rating": 6
+      },
+      {
+        "name": "Trader Life Simulator 2",
+        "genres": [
+          "Simulator",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Panelki",
+        "genres": [
+          "Simulator",
+          "Adventure",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Midnight Ghost Hunt",
+        "genres": [
+          "Indie"
+        ],
+        "rating": 6.2
+      },
+      {
+        "name": "Better Than Dead",
+        "genres": [
+          "Simulator",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Dead Signal",
+        "genres": [
+          "Simulator",
+          "Indie"
+        ],
+        "rating": 7.9
+      },
+      {
+        "name": "Penguins Can Fly",
+        "genres": [
+          "Simulator",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Workshop Simulator",
+        "genres": [
+          "Simulator",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Aspen: Uncanny Home",
+        "genres": [
+          "Simulator",
+          "Adventure",
+          "Indie"
+        ],
+        "rating": null
+      }
+    ]
+  },
+  {
     "id": 224612,
     "slug": "hyper-drill",
     "title": "Hyper Drill",
@@ -7668,7 +7334,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7hf1.jpg",
-    "color": "amber",
+    "color": "teal",
     "summary": "Hyper Drill is a speedrunning runner game, where you fly at supersonic speed and destroy everything in your path. Drill through any obstacle, jump between different galaxies, and uncover the mysteries of the universe.",
     "youtubeId": null,
     "developers": [],
@@ -7946,7 +7612,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaju8.jpg",
-    "color": "pink",
+    "color": "coral",
     "summary": "Join Annie and Tristan, the Re-collector, in the collapsing tower “Worseth” to retrieve treasures. Will you keep exploring, or make your escape? Make the best choices if you want to bring back more treasures!",
     "youtubeId": null,
     "developers": [
@@ -8084,7 +7750,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coborg.jpg",
-    "color": "blue",
+    "color": "purple",
     "summary": "A fast-paced puzzle platformer where you must loop through variations of the same level in order to win! Collect artifacts to make the previously impossible actually possible.",
     "youtubeId": null,
     "developers": [],
@@ -8221,7 +7887,7 @@
     ],
     "hype": 1,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmpc.jpg",
-    "color": "teal",
+    "color": "amber",
     "summary": "With the help of a custom emulator, a lost 90s puzzle platformer game has finally been restored. Explore the secrets of the dam, find out what happened to your friends, and save the valley from the monster lying in its depths.",
     "youtubeId": null,
     "developers": [],
@@ -8356,7 +8022,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc606.jpg",
-    "color": "coral",
+    "color": "pink",
     "summary": "Bros of Bench is a chaotic co-op platformer where two players form a dumbbell connected by an adjustable bar. Alternate between lifting each other and flying with jetpacks while mastering coordination, physics, and timing.",
     "youtubeId": null,
     "developers": [],
@@ -8511,7 +8177,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4ig.jpg",
-    "color": "purple",
+    "color": "blue",
     "summary": "Exorcist is a first-person horror role-playing game where players step into the shoes of an exorcist, visit haunted locations, follow clues, complete specific tasks, and gradually uncover the truth behind the haunting",
     "youtubeId": null,
     "developers": [],
@@ -8664,7 +8330,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocm7l.jpg",
-    "color": "amber",
+    "color": "teal",
     "summary": "Night shift at a distribution center. Ordinary packages go forward, strange ones go to reject. Just dont make a mistake when the boxes start containing things that should never be there.",
     "youtubeId": null,
     "developers": [],
@@ -8840,7 +8506,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmd4.jpg",
-    "color": "pink",
+    "color": "coral",
     "summary": "In 2222, your AI secretly sends over 3,000 job applications worldwide without you knowing. Soon after, three powerful women appear, each insisting you belong with her. You’re thrown into a growing crisis, their ambitions colliding endlessly. What do they actually want from you?",
     "youtubeId": null,
     "developers": [],
@@ -9019,7 +8685,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod6ew.jpg",
-    "color": "blue",
+    "color": "purple",
     "summary": "Build and defend a settlement with an increasing number of gnomes. Gnomes chop wood, build things, and fight. Some become giants. Some become nanognomes. There are 52 buildings and 900 tech tree perks. The gnomes have options.",
     "youtubeId": null,
     "developers": [
@@ -9172,7 +8838,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod967.jpg",
-    "color": "teal",
+    "color": "amber",
     "summary": "In 1944, unprecedented disaster struck Japan, forcing it to accept an unconditional ceasefire from its enemy nations in World War 2. As a result, the Japanese have become a people without a nation, but they still come together and do whatever it takes to live without giving up...",
     "youtubeId": null,
     "developers": [
@@ -9343,7 +9009,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddt1.jpg",
-    "color": "coral",
+    "color": "pink",
     "summary": "The first free Seifuku Kanojo 3 DLC and fifth overall for the Seifuku Kanojo series. This one focus on Igisu Meika.",
     "youtubeId": null,
     "developers": [
@@ -9483,7 +9149,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpzw.jpg",
-    "color": "purple",
+    "color": "blue",
     "summary": "Welcome to the Meme Space—a dream of scattered fragments. Cross the plains, descend to the deep-sea city, link time, and ride to the Silver River. A denpa-style roaming text adventure, made for you.",
     "youtubeId": null,
     "developers": [],
@@ -9660,7 +9326,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvmc.jpg",
-    "color": "amber",
+    "color": "teal",
     "summary": "A Showa-era closed-circle mystery horror visual novel set on a remote island, where nine mourners with hidden secrets are drawn into a murder investigation. As detective Osaki unravels the truth behind a servant’s death and the mysterious past of actress An Ooe, mystery, horror, and romance intertwine in a tense isolated setting.\n\nThe Nintendo Switch version adds new voice acting for Hinode, new episodes for the Case Files, a BGM player, a Voice Save feature, and original packaging artwork by Rinko Kurosawa.",
     "youtubeId": null,
     "developers": [
@@ -9839,7 +9505,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codt5t.jpg",
-    "color": "pink",
+    "color": "coral",
     "summary": "Bus Fever Party: The Original is a single-player 3D puzzle in which players dispatch buses from a crowded parking lot. Passengers board buses of the same colour, and a full bus leaves to free its boarding bay. The main campaign has no time limit.",
     "youtubeId": null,
     "developers": [
@@ -9981,7 +9647,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx6x.jpg",
-    "color": "blue",
+    "color": "purple",
     "summary": "Can you move a mountain with a spoon? Mountain Mover is a first-person digging sim where you dig, haul dirt, and find easier ways to get the job done. Every so often, take a few steps back and see how much of the mountain you’ve moved.",
     "youtubeId": null,
     "developers": [
@@ -10167,12 +9833,12 @@
         "rating": 3
       },
       {
-        "name": "Parcel Simulator",
+        "name": "Crime Scene Cleaner",
         "genres": [
           "Simulator",
           "Indie"
         ],
-        "rating": null
+        "rating": 7
       }
     ]
   },
@@ -10193,7 +9859,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyow.jpg",
-    "color": "teal",
+    "color": "amber",
     "summary": "Cathedral of Ash is a story-driven gothic brawler. Kwang the hunter has tracked his brother Gideon to a ruined gothic cathedral and cuts his way through the burning courtyard, the great nave and the sunken chapel beneath the altar. Afterwards Gideon's ghost walks with him through the ruined city. The game has five chapters, boss fights with cutscenes, extra modes such as Survival, City Hunt and Boss Rush, and two hand-inked comic bonus levels.",
     "youtubeId": null,
     "developers": [
@@ -10249,7 +9915,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzlm.jpg",
-    "color": "coral",
+    "color": "pink",
     "summary": "Nanjing, 1402. As rebel forces breach Jinchuan Gate and the Imperial Palace goes up in flames, disgraced Imperial Guard officer Cui Li pulls a surviving girl named A-He from a courtyard well—only to uncover an official death register that already marked everyone in the untouched courtyard as dead. Ordered to escort her 800 li south along the Grand Canal, he soon discovers his own name is on the execution ledger.",
     "youtubeId": null,
     "developers": [],
@@ -10434,7 +10100,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob3nf.jpg",
-    "color": "purple",
+    "color": "blue",
     "summary": "JRPG style experience with hints of team building and strategy. Uncover a metaphysical mystery from an unlikely inheritance. Cipher the code and face the powers that may be.",
     "youtubeId": null,
     "developers": [],
@@ -10564,7 +10230,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobk0q.jpg",
-    "color": "amber",
+    "color": "teal",
     "summary": "Bang bang! Shoot raining asteroids, dodge attacks of flying insects and battle against huge weird monsters! Gain exp, level up, pick perk and then rinse & repeat. Story? Nobody cares. If you are looking for a difficult and punishing game, don't leave without playing this one.",
     "youtubeId": null,
     "developers": [],
@@ -10743,7 +10409,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocdee.jpg",
-    "color": "pink",
+    "color": "coral",
     "summary": "Enjoy 4 games in 1 with this irresistible games pack!",
     "youtubeId": null,
     "developers": [],
@@ -10880,7 +10546,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocx5h.jpg",
-    "color": "blue",
+    "color": "purple",
     "summary": null,
     "youtubeId": null,
     "developers": [
@@ -11014,7 +10680,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5ju.jpg",
-    "color": "teal",
+    "color": "amber",
     "summary": "You've fallen into an endless wishing well, with nothing but a rope and far too much momentum. Swing, snare and squash to survive in this difficult physics platformer with roguelite runs and secrets worth falling for.",
     "youtubeId": null,
     "developers": [
@@ -11246,7 +10912,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbjx.jpg",
-    "color": "coral",
+    "color": "pink",
     "summary": "In a world where Emotion is energy, a vengeful pilot boards a dangerous, desire-fueled Makina and descends into the emotion-addicted city. Defy the twisted rulers—a scientist, architect, K-pop idol, and director—to tear down their grand plan. A hybrid adventure of mech action and stealth: Makina.",
     "youtubeId": null,
     "developers": [],
@@ -11454,7 +11120,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddci.jpg",
-    "color": "purple",
+    "color": "blue",
     "summary": "NITRO CHiRAL's hit BL adventure game DRAMAtical Murder re:code is now available on Steam! Aoba, our protagonist, spends his days working part-time at Hum-Drum Junk. All he ever wanted was to live a peaceful life. However, strange events have begun transpiring in places beyond his fathoming.",
     "youtubeId": null,
     "developers": [
@@ -11609,7 +11275,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxns.jpg",
-    "color": "amber",
+    "color": "teal",
     "summary": "In this rogue-lite RPG play as Kanade, a magical girl descending into a deadly dungeon to rescue captured villagers. Choose your path, survive traps and fierce enemies, and battle the demon Sisters blocking your way. Will you save them, or be lost below?",
     "youtubeId": null,
     "developers": [
@@ -11756,7 +11422,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc0cy.jpg",
-    "color": "pink",
+    "color": "coral",
     "summary": "Immortality is not a blessing, it is a burden. As Milton Clarke, you work at the 47/B Mandatory Sleep Hospital, review documents, surf the internet, and decide who will no longer exist. You don’t kill anyone. You only “put them to sleep.” The rules are clear. Every decision has consequences.",
     "youtubeId": null,
     "developers": [
@@ -11944,7 +11610,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5gd.jpg",
-    "color": "blue",
+    "color": "purple",
     "summary": "“If you are not loved, you won’t survive—” A girl slowly turning into a monster, and the “Metrica” who hunt her. A survival otome game where you waver between reason and instinct.",
     "youtubeId": null,
     "developers": [
@@ -12091,7 +11757,7 @@
     "genres": [],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod6fg.jpg",
-    "color": "teal",
+    "color": "amber",
     "summary": "A minimalist incremental fishing game about mastering the sea. Time your strikes, chain perfect hits, build your boat, and design powerful trophy loadouts to survive increasingly chaotic runs.",
     "youtubeId": null,
     "developers": [
@@ -12104,10 +11770,14 @@
     "gameModes": [
       "Single player"
     ],
-    "playerPerspectives": [],
+    "playerPerspectives": [
+      "Bird view / Isometric"
+    ],
     "franchises": [],
     "collections": [],
-    "engine": [],
+    "engine": [
+      "Unity"
+    ],
     "alternativeNames": [],
     "releases": [
       {
@@ -12280,9 +11950,10 @@
         "rating": null
       },
       {
-        "name": "Beyond the Curtains",
+        "name": "Tribes of the Ridge",
         "genres": [
           "Simulator",
+          "Strategy",
           "Indie"
         ],
         "rating": null
@@ -12296,6 +11967,23 @@
         "rating": null
       },
       {
+        "name": "Beyond the Curtains",
+        "genres": [
+          "Simulator",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
+        "name": "The Rabbit Haul",
+        "genres": [
+          "Strategy",
+          "Adventure",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
         "name": "Reflection Witch",
         "genres": [
           "Indie"
@@ -12303,53 +11991,37 @@
         "rating": null
       },
       {
-        "name": "Starshapes",
+        "name": "The Ghost and The Phoenix",
         "genres": [
-          "Puzzle",
+          "Adventure",
           "Indie"
         ],
         "rating": null
       },
       {
-        "name": "Dark Age Dinos",
+        "name": "Wish Upon a Llama",
         "genres": [
           "Role-playing (RPG)",
+          "Simulator",
           "Strategy",
           "Indie"
         ],
         "rating": null
       },
       {
-        "name": "Goofy Dungeon",
+        "name": "Songs of Glimmerwick",
         "genres": [
-          "Puzzle",
+          "Role-playing (RPG)",
           "Adventure"
         ],
         "rating": null
       },
       {
-        "name": "Deadzoned",
-        "genres": [
-          "Role-playing (RPG)",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Swappy World",
+        "name": "Nature",
         "genres": [
           "Simulator",
           "Strategy",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Maid In Wonderland",
-        "genres": [
-          "Adventure",
+          "Turn-based strategy (TBS)",
           "Indie"
         ],
         "rating": null
@@ -12372,7 +12044,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codhru.jpg",
-    "color": "coral",
+    "color": "pink",
     "summary": "Break the cycle and find new love, or embrace your handsome (but creepy) Yandere soulmate in this horror romance visual novel.",
     "youtubeId": null,
     "developers": [
@@ -12523,7 +12195,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzli.jpg",
-    "color": "purple",
+    "color": "blue",
     "summary": "Eudia of the Sky City is a role-playing game where you play as Eudia, a girl created to serve as the \"Unifier\" of the planet Kunepas. To save the planet from the brink of destruction, she sets out on an adventure across six dimensions. Examine the stone monuments hidden in dungeons to learn new skills. Talk to Telos to strengthen certain abilities. Gear up at shops and gain an edge on your adventure.",
     "youtubeId": null,
     "developers": [],
@@ -12595,7 +12267,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzlp.jpg",
-    "color": "amber",
+    "color": "teal",
     "summary": "Late 1990s. A snowbound old factory dormitory stands just 8 hours from demolition. Returning with only your father's old hand-crank flashlight, step through frozen corridors and memories to piece together a forgotten night from 20 years ago.",
     "youtubeId": null,
     "developers": [],
@@ -12776,7 +12448,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocniy.jpg",
-    "color": "pink",
+    "color": "coral",
     "summary": "Delivery Survivors is a survivor-like action roguelite game. Gather powerful relics and weapons, level up your character, create unique builds and slaughter your way through endless minions and bosses in the dungeon.",
     "youtubeId": null,
     "developers": [],
@@ -12971,7 +12643,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coco76.jpg",
-    "color": "blue",
+    "color": "purple",
     "summary": "In this Roguelike deckbuilder, arrange rooms for eccentric animal guests under overbooking pressure to meet KPIs. Upgrade rooms with furniture, and squeeze in your freeloading Panda Manager at peak capacity.",
     "youtubeId": null,
     "developers": [
@@ -13182,7 +12854,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs13.jpg",
-    "color": "teal",
+    "color": "amber",
     "summary": "Team up with friends in this 1-4 player co-op survival game. Build a massive mobile base, automate your production, and terraform a dead red desert into a lush green world. Craft weapons to survive nightly skeleton attacks and uncover the dark mystery of the lost 14th team.",
     "youtubeId": null,
     "developers": [],
@@ -13454,7 +13126,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctez.jpg",
-    "color": "coral",
+    "color": "pink",
     "summary": "3-Match Puzzle × Human Observation × Horror Novel Recycle Shop ECO is a binary art style 3-match puzzle and horror novel game. Fulfill customers' requests, gather information about them, and explore a hidden world of horror.",
     "youtubeId": null,
     "developers": [],
@@ -13615,7 +13287,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfad.jpg",
-    "color": "purple",
+    "color": "blue",
     "summary": "A simple, fast-paced versus party game starring Fang the bunny and friends. Bonk with a hammer or block with a helmet. One hit wins a round. First to five wins a match. Play side by side on one PC, or online. There's a story mode and CPU battles for solo players.",
     "youtubeId": null,
     "developers": [],
@@ -13692,7 +13364,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codkqi.jpg",
-    "color": "amber",
+    "color": "teal",
     "summary": "A cozy first-person game based on an old fable from 1522: a father sends his son out to dig over a huge field, and all he has is a teaspoon. Little by little you earn better tools (fork, trowel, spade and hoe), hire helpers from the village, plough with ox teams and later steam engines, and plant tulips, sunflowers and lupins until the whole land is in bloom. There is no time pressure and no way to lose. In the evening the father sits on the bench and tells stories, and there are animals to pet, fables to find and a chicken race to bet on.",
     "youtubeId": null,
     "developers": [],
@@ -13832,7 +13504,7 @@
     ],
     "hype": 1,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyek.jpg",
-    "color": "pink",
+    "color": "coral",
     "summary": "One mosquito ruined your night. The other trillions are about to pay. Go from swatting mosquitoes by hand to blasting massive swarms with ridiculous weapons and building automated death traps. Wipe out every mosquito on Earth in this first-person incremental game for 1–4 players.",
     "youtubeId": null,
     "developers": [
@@ -14078,7 +13750,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzce.jpg",
-    "color": "blue",
+    "color": "purple",
     "summary": "Control a clumsy 4-ton elephant one leg at a time across wild, trap-filled maps. Break something or slip up, and you start over! Go solo across 12 storeys, or jump into chaotic 4-player online Races, Capture the Flag, and Shared Elephant co-op with built-in proximity voice chat.",
     "youtubeId": null,
     "developers": [
@@ -14375,7 +14047,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codz75.jpg",
-    "color": "teal",
+    "color": "amber",
     "summary": "Big Brawl is a party fighting game for up to 20 players. In team and free-for-all matches, players break apart arenas, throw debris and knock opponents off the map. Dealing damage fills an ascension meter that unlocks flight, stronger attacks and the ability to pick up and throw rivals. The game features more than 40 maps and an offline practice mode against bots.",
     "youtubeId": null,
     "developers": [
@@ -14589,7 +14261,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaocp.jpg",
-    "color": "coral",
+    "color": "pink",
     "summary": "Tiara is an exploration-focused narrative game where you play through a number of days (and dream through a number of nights) to uncover the story of Tiara's life.\n\nThe game takes place over an eventful month after Tiara has decided not to pursue the life her father wants from her any longer.\n\nAs you play through the days you'll encounter strange situations and surreal dreams with many mysteries to work out. Each day involves exploring a number of environments, interacting with characters, and working out game mechanics. These explorations will help you understand what occurred during this month of Tiara's life.",
     "youtubeId": null,
     "developers": [
@@ -14766,7 +14438,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coapqu.jpg",
-    "color": "purple",
+    "color": "blue",
     "summary": "Unload trains, sort and package shipments, and keep the yard efficient. In Train Cargo Simulator, your performance keeps the company running and that's exactly how it should be.",
     "youtubeId": null,
     "developers": [],
@@ -14989,7 +14661,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocir8.jpg",
-    "color": "amber",
+    "color": "teal",
     "summary": "Tactical roguelike deckbuilder: play solo or in online co-op with up to 4 players. Choose your character, level up your class, collect and play cards to attack, defend, heal, summon allies, place traps, and alter the terrain in turn-based isometric battles to overthrow a tyrant king.",
     "youtubeId": null,
     "developers": [
@@ -15207,7 +14879,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockxh.jpg",
-    "color": "pink",
+    "color": "coral",
     "summary": "Chess of the Hidden Gates fuses roguelike deckbuilding with the footwork of Chinese chess—every card in your hand is a move, and every move decides who gets taken. The world is a board; everything is a piece. Outmaneuver ancient spirits square by square: victory takes more than raw power—it takes position. The battle of Zhuolu never ended; its endgame lies locked behind the Eight Gates, and you are the last player to enter.",
     "youtubeId": null,
     "developers": [
@@ -15433,7 +15105,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9mr.jpg",
-    "color": "blue",
+    "color": "purple",
     "summary": "Crystal Surge is a top-down extraction shooter with roguelite elements. Scavenge ruins, combine gear and random blessings, plan routes and deploy turrets. Fight with guns and powers, then extract to trade loot and grow stronger. Leave now or face a boss? Die and lose everything you carry.",
     "youtubeId": null,
     "developers": [
@@ -15656,7 +15328,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpi7.jpg",
-    "color": "teal",
+    "color": "amber",
     "summary": "Border of Rain is a visual novel in the body horror/sovietpunk genre by developers from exUSSR.",
     "youtubeId": null,
     "developers": [],
@@ -15701,7 +15373,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codtfp.jpg",
-    "color": "coral",
+    "color": "pink",
     "summary": "A chaotic 14 player first-person bird hunt. Blast incoming flocks, send your dogs to retrieve, earn cash for better gear, and chase golden ducks and a flying rainbow unicorn. Friendly fire is optional. Trusting your friends isn't.",
     "youtubeId": null,
     "developers": [
@@ -15926,7 +15598,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codweb.jpg",
-    "color": "purple",
+    "color": "blue",
     "summary": "Your pencil is your only weapon. Draw a shape, let it drop, and watch physics decide your fate. Will it roll straight into the finish... or bounce into the lava and explode into a hundred pieces? There is only one way to find out.",
     "youtubeId": null,
     "developers": [
@@ -16067,7 +15739,7 @@
     ],
     "hype": 1,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzqe.jpg",
-    "color": "amber",
+    "color": "teal",
     "summary": "One morning, Reimu wakes up absolutely ripped. Out in the shrine courtyard, Marisa is already working up a sweat. All of Gensokyo has caught the fitness bug.\n\nThere’s only one way to settle this incident. With your fists. In Touhou Niku Danmaku, familiar faces go head-to-head with powerful new physiques and their signature spells.",
     "youtubeId": null,
     "developers": [],
@@ -16169,5 +15841,53 @@
         "rating": null
       }
     ]
+  },
+  {
+    "id": 436694,
+    "slug": "true-bad-happy-end",
+    "title": "True Bad Happy End",
+    "url": "https://www.igdb.com/games/true-bad-happy-end",
+    "releaseDate": "2026-12-30",
+    "price": "TBD",
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "Indie",
+      "Visual Novel"
+    ],
+    "hype": 0,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzxs.jpg",
+    "color": "coral",
+    "summary": null,
+    "youtubeId": null,
+    "developers": [
+      "Bungeibu"
+    ],
+    "publishers": [
+      "Bungeibu"
+    ],
+    "themes": [],
+    "gameModes": [
+      "Single player"
+    ],
+    "playerPerspectives": [
+      "Text"
+    ],
+    "franchises": [],
+    "collections": [],
+    "engine": [],
+    "alternativeNames": [],
+    "releases": [
+      {
+        "date": "Dec 30, 2026",
+        "platform": "PC (Microsoft Windows)",
+        "region": "Worldwide"
+      }
+    ],
+    "websites": [],
+    "ageRatings": [],
+    "languageSupports": [],
+    "similarGames": []
   }
 ]
