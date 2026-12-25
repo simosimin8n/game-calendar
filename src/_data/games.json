@@ -1,1671 +1,5 @@
 [
   {
-    "id": 382554,
-    "slug": "cartomancy",
-    "title": "Cartomancy",
-    "url": "https://www.igdb.com/games/cartomancy",
-    "releaseDate": "2026-12-25",
-    "price": "TBD",
-    "platforms": [
-      "PC"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Indie"
-    ],
-    "hype": 0,
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob3nf.jpg",
-    "color": "teal",
-    "summary": "JRPG style experience with hints of team building and strategy. Uncover a metaphysical mystery from an unlikely inheritance. Cipher the code and face the powers that may be.",
-    "youtubeId": null,
-    "developers": [],
-    "publishers": [],
-    "themes": [],
-    "gameModes": [
-      "Single player"
-    ],
-    "playerPerspectives": [],
-    "franchises": [],
-    "collections": [],
-    "engine": [],
-    "alternativeNames": [],
-    "releases": [
-      {
-        "date": "Dec 25, 2026",
-        "platform": "PC (Microsoft Windows)",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [
-      {
-        "language": "English",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      }
-    ],
-    "similarGames": [
-      {
-        "name": "The Rising of the Shield Hero: Relive the Animation",
-        "genres": [
-          "Role-playing (RPG)",
-          "Indie"
-        ],
-        "rating": 7
-      },
-      {
-        "name": "Whispering Breeze",
-        "genres": [
-          "Role-playing (RPG)",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Yarimono",
-        "genres": [
-          "Role-playing (RPG)",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Campus Shock Night",
-        "genres": [
-          "Role-playing (RPG)",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Meguru Dungeon",
-        "genres": [
-          "Role-playing (RPG)",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Chanye's Home",
-        "genres": [
-          "Role-playing (RPG)",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Tiny Hero Idle",
-        "genres": [
-          "Role-playing (RPG)",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "DynastyKick",
-        "genres": [
-          "Role-playing (RPG)",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Revenge Of The Colon",
-        "genres": [
-          "Role-playing (RPG)",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Safe House",
-        "genres": [
-          "Role-playing (RPG)",
-          "Indie"
-        ],
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": 390560,
-    "slug": "asteroid-patrol",
-    "title": "Asteroid Patrol",
-    "url": "https://www.igdb.com/games/asteroid-patrol",
-    "releaseDate": "2026-12-25",
-    "price": "TBD",
-    "platforms": [
-      "PC"
-    ],
-    "genres": [
-      "Indie"
-    ],
-    "hype": 0,
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobk0q.jpg",
-    "color": "coral",
-    "summary": "Bang bang! Shoot raining asteroids, dodge attacks of flying insects and battle against huge weird monsters! Gain exp, level up, pick perk and then rinse & repeat. Story? Nobody cares. If you are looking for a difficult and punishing game, don't leave without playing this one.",
-    "youtubeId": null,
-    "developers": [],
-    "publishers": [],
-    "themes": [
-      "Action"
-    ],
-    "gameModes": [
-      "Single player"
-    ],
-    "playerPerspectives": [
-      "Side view"
-    ],
-    "franchises": [],
-    "collections": [],
-    "engine": [],
-    "alternativeNames": [],
-    "releases": [
-      {
-        "date": "Dec 25, 2026",
-        "platform": "PC (Microsoft Windows)",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [
-      {
-        "language": "English",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Japanese",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Polish",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Portuguese (Brazil)",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Russian",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Chinese (Simplified)",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Thai",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Turkish",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Spanish (Mexico)",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      }
-    ],
-    "similarGames": [
-      {
-        "name": "Wind Runners",
-        "genres": [
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Velocity Vortex",
-        "genres": [
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Polygoneer",
-        "genres": [
-          "Indie"
-        ],
-        "rating": 7
-      },
-      {
-        "name": "Super Samurai Rampage",
-        "genres": [
-          "Indie"
-        ],
-        "rating": 7
-      },
-      {
-        "name": "Changed",
-        "genres": [
-          "Role-playing (RPG)",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 8.3
-      },
-      {
-        "name": "Tiny Onion Knight",
-        "genres": [
-          "Platform",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Bad Day",
-        "genres": [
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Keyboard Killers",
-        "genres": [
-          "Simulator",
-          "Indie"
-        ],
-        "rating": 6
-      },
-      {
-        "name": "Stellar 2D",
-        "genres": [
-          "Shooter",
-          "Indie"
-        ],
-        "rating": 4
-      },
-      {
-        "name": "Trip to Vinelands",
-        "genres": [
-          "Indie"
-        ],
-        "rating": 8
-      }
-    ]
-  },
-  {
-    "id": 409549,
-    "slug": "power-racing-bundle-4",
-    "title": "Power Racing Bundle 4",
-    "url": "https://www.igdb.com/games/power-racing-bundle-4",
-    "releaseDate": "2026-12-25",
-    "price": "TBD",
-    "platforms": [
-      "Switch"
-    ],
-    "genres": [
-      "Racing",
-      "Simulator",
-      "Sport"
-    ],
-    "hype": 0,
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocdee.jpg",
-    "color": "purple",
-    "summary": "Enjoy 4 games in 1 with this irresistible games pack!",
-    "youtubeId": null,
-    "developers": [],
-    "publishers": [],
-    "themes": [],
-    "gameModes": [],
-    "playerPerspectives": [],
-    "franchises": [],
-    "collections": [],
-    "engine": [],
-    "alternativeNames": [],
-    "releases": [
-      {
-        "date": "Dec 25, 2026",
-        "platform": "Nintendo Switch",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [
-      {
-        "language": "Japanese",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      }
-    ],
-    "similarGames": [
-      {
-        "name": "F1 2019",
-        "genres": [
-          "Racing",
-          "Simulator",
-          "Sport"
-        ],
-        "rating": 8.1
-      },
-      {
-        "name": "MotoGP 23",
-        "genres": [
-          "Racing",
-          "Simulator",
-          "Sport"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Monster Energy Supercross 6: The Official Videogame",
-        "genres": [
-          "Racing",
-          "Simulator",
-          "Sport"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Ala Mobile GP",
-        "genres": [
-          "Racing",
-          "Simulator",
-          "Sport"
-        ],
-        "rating": null
-      },
-      {
-        "name": "MotoGP 21",
-        "genres": [
-          "Racing",
-          "Simulator",
-          "Sport"
-        ],
-        "rating": 8
-      },
-      {
-        "name": "Monster Energy Supercross: The Official Videogame 4",
-        "genres": [
-          "Racing",
-          "Simulator",
-          "Sport"
-        ],
-        "rating": null
-      },
-      {
-        "name": "FIA European Truck Racing Championship",
-        "genres": [
-          "Racing",
-          "Simulator",
-          "Sport"
-        ],
-        "rating": 5.6
-      },
-      {
-        "name": "MotoGP 19",
-        "genres": [
-          "Racing",
-          "Simulator",
-          "Sport"
-        ],
-        "rating": 7.8
-      },
-      {
-        "name": "Monster Energy Supercross: The Official Videogame 2",
-        "genres": [
-          "Racing",
-          "Simulator",
-          "Sport"
-        ],
-        "rating": 6
-      },
-      {
-        "name": "MotoGP 18",
-        "genres": [
-          "Racing",
-          "Simulator",
-          "Sport"
-        ],
-        "rating": 7.5
-      }
-    ]
-  },
-  {
-    "id": 418411,
-    "slug": "homerarete-nobiru-sr-shoujo-tachi-2",
-    "title": "Homerarete Nobiru SR Shoujo-tachi 2",
-    "url": "https://www.igdb.com/games/homerarete-nobiru-sr-shoujo-tachi-2",
-    "releaseDate": "2026-12-25",
-    "price": "TBD",
-    "platforms": [
-      "PC"
-    ],
-    "genres": [
-      "Visual Novel"
-    ],
-    "hype": 0,
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocx5h.jpg",
-    "color": "amber",
-    "summary": null,
-    "youtubeId": null,
-    "developers": [
-      "MOONSTONE Cherry"
-    ],
-    "publishers": [
-      "MOONSTONE"
-    ],
-    "themes": [
-      "Comedy",
-      "Erotic",
-      "Romance"
-    ],
-    "gameModes": [
-      "Single player"
-    ],
-    "playerPerspectives": [
-      "Text"
-    ],
-    "franchises": [],
-    "collections": [
-      "Please Praise the SR Girls"
-    ],
-    "engine": [],
-    "alternativeNames": [],
-    "releases": [
-      {
-        "date": "Dec 25, 2026",
-        "platform": "PC (Microsoft Windows)",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [],
-    "similarGames": [
-      {
-        "name": "Your Boyfriend",
-        "genres": [
-          "Simulator",
-          "Indie",
-          "Visual Novel"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Four Elements Trainer",
-        "genres": [
-          "Visual Novel"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Camp Buddy",
-        "genres": [
-          "Visual Novel"
-        ],
-        "rating": 7.2
-      },
-      {
-        "name": "Starless: Nymphomaniacs' Paradise",
-        "genres": [
-          "Visual Novel"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Noble Works",
-        "genres": [
-          "Visual Novel"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Leap of Faith",
-        "genres": [
-          "Indie",
-          "Visual Novel"
-        ],
-        "rating": 8.8
-      },
-      {
-        "name": "Doodle Date",
-        "genres": [
-          "Simulator",
-          "Indie",
-          "Visual Novel"
-        ],
-        "rating": 7.9
-      },
-      {
-        "name": "All Men Are Pigs",
-        "genres": [
-          "Simulator",
-          "Visual Novel"
-        ],
-        "rating": null
-      },
-      {
-        "name": "The Impossible Quiz",
-        "genres": [
-          "Puzzle"
-        ],
-        "rating": 7.7
-      },
-      {
-        "name": "Shota Kare!",
-        "genres": [
-          "Adventure",
-          "Visual Novel"
-        ],
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": 423895,
-    "slug": "wishknot",
-    "title": "Wishknot",
-    "url": "https://www.igdb.com/games/wishknot",
-    "releaseDate": "2026-12-25",
-    "price": "TBD",
-    "platforms": [
-      "PC"
-    ],
-    "genres": [
-      "Platform",
-      "Adventure",
-      "Indie",
-      "Arcade"
-    ],
-    "hype": 0,
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5ju.jpg",
-    "color": "pink",
-    "summary": "You've fallen into an endless wishing well, with nothing but a rope and far too much momentum. Swing, snare and squash to survive in this difficult physics platformer with roguelite runs and secrets worth falling for.",
-    "youtubeId": null,
-    "developers": [
-      "Guck"
-    ],
-    "publishers": [
-      "Guck"
-    ],
-    "themes": [
-      "Action",
-      "Survival"
-    ],
-    "gameModes": [
-      "Single player"
-    ],
-    "playerPerspectives": [
-      "Side view"
-    ],
-    "franchises": [],
-    "collections": [],
-    "engine": [],
-    "alternativeNames": [],
-    "releases": [
-      {
-        "date": "Dec 25, 2026",
-        "platform": "Mac",
-        "region": "Worldwide"
-      },
-      {
-        "date": "Dec 25, 2026",
-        "platform": "PC (Microsoft Windows)",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [
-      {
-        "language": "Chinese (Simplified)",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "English",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Spanish (Mexico)",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Russian",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Portuguese (Brazil)",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Korean",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Polish",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Japanese",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Spanish (Spain)",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "French",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Italian",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "Turkish",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      },
-      {
-        "language": "German",
-        "audio": false,
-        "subtitles": false,
-        "interface": true
-      }
-    ],
-    "similarGames": [
-      {
-        "name": "Big Tower Tiny Square",
-        "genres": [
-          "Platform",
-          "Adventure",
-          "Indie",
-          "Arcade"
-        ],
-        "rating": 7
-      },
-      {
-        "name": "Tower Fortress",
-        "genres": [
-          "Platform",
-          "Adventure",
-          "Indie",
-          "Arcade"
-        ],
-        "rating": 7
-      },
-      {
-        "name": "1 Screen Platformer",
-        "genres": [
-          "Platform",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 7.6
-      },
-      {
-        "name": "Khimera: Destroy All Monster Girls",
-        "genres": [
-          "Platform",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 7
-      },
-      {
-        "name": "Changed",
-        "genres": [
-          "Role-playing (RPG)",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 8.3
-      },
-      {
-        "name": "Old Boy",
-        "genres": [
-          "Platform",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "The Darkest Tales: Into the Nightmare",
-        "genres": [
-          "Platform",
-          "Simulator",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Vesper",
-        "genres": [
-          "Platform",
-          "Puzzle",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Mago",
-        "genres": [
-          "Platform",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Seen",
-        "genres": [
-          "Platform",
-          "Puzzle",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 6
-      }
-    ]
-  },
-  {
-    "id": 428526,
-    "slug": "makina",
-    "title": "Makina",
-    "url": "https://www.igdb.com/games/makina",
-    "releaseDate": "2026-12-25",
-    "price": "TBD",
-    "platforms": [
-      "PC"
-    ],
-    "genres": [
-      "Platform",
-      "Adventure",
-      "Indie"
-    ],
-    "hype": 0,
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbjx.jpg",
-    "color": "blue",
-    "summary": "In a world where Emotion is energy, a vengeful pilot boards a dangerous, desire-fueled Makina and descends into the emotion-addicted city. Defy the twisted rulers—a scientist, architect, K-pop idol, and director—to tear down their grand plan. A hybrid adventure of mech action and stealth: Makina.",
-    "youtubeId": null,
-    "developers": [],
-    "publishers": [],
-    "themes": [
-      "Action",
-      "Science fiction"
-    ],
-    "gameModes": [
-      "Single player"
-    ],
-    "playerPerspectives": [
-      "Side view"
-    ],
-    "franchises": [],
-    "collections": [],
-    "engine": [],
-    "alternativeNames": [],
-    "releases": [
-      {
-        "date": "Dec 25, 2026",
-        "platform": "PC (Microsoft Windows)",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [
-      {
-        "language": "English",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Chinese (Simplified)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Chinese (Traditional)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Japanese",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Korean",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "French",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Italian",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Spanish (Spain)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Russian",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Portuguese (Brazil)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Portuguese (Portugal)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      }
-    ],
-    "similarGames": [
-      {
-        "name": "1 Screen Platformer",
-        "genres": [
-          "Platform",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 7.6
-      },
-      {
-        "name": "Khimera: Destroy All Monster Girls",
-        "genres": [
-          "Platform",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 7
-      },
-      {
-        "name": "Changed",
-        "genres": [
-          "Role-playing (RPG)",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 8.3
-      },
-      {
-        "name": "Biota",
-        "genres": [
-          "Shooter",
-          "Platform",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Old Boy",
-        "genres": [
-          "Platform",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "The Darkest Tales: Into the Nightmare",
-        "genres": [
-          "Platform",
-          "Simulator",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Terra Earth",
-        "genres": [
-          "Platform",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Le Voyage de Toki",
-        "genres": [
-          "Platform",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Vesper",
-        "genres": [
-          "Platform",
-          "Puzzle",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Mago",
-        "genres": [
-          "Platform",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": 429568,
-    "slug": "dramatical-murder-re-code-nitro-archive",
-    "title": "Dramatical Murder Re:code - Nitro Archive",
-    "url": "https://www.igdb.com/games/dramatical-murder-re-code-nitro-archive",
-    "releaseDate": "2026-12-25",
-    "price": "TBD",
-    "platforms": [
-      "PC"
-    ],
-    "genres": [
-      "Adventure",
-      "Visual Novel"
-    ],
-    "hype": 0,
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddci.jpg",
-    "color": "teal",
-    "summary": "NITRO CHiRAL's hit BL adventure game DRAMAtical Murder re:code is now available on Steam! Aoba, our protagonist, spends his days working part-time at Hum-Drum Junk. All he ever wanted was to live a peaceful life. However, strange events have begun transpiring in places beyond his fathoming.",
-    "youtubeId": null,
-    "developers": [
-      "Nitro Plus"
-    ],
-    "publishers": [
-      "Nitro Plus",
-      "Nitro Chiral"
-    ],
-    "themes": [
-      "Science fiction",
-      "Romance"
-    ],
-    "gameModes": [
-      "Single player"
-    ],
-    "playerPerspectives": [
-      "Text"
-    ],
-    "franchises": [],
-    "collections": [],
-    "engine": [],
-    "alternativeNames": [
-      "DRAMAtical Murder re:code NITRO ARCHIVE"
-    ],
-    "releases": [
-      {
-        "date": "Dec 25, 2026",
-        "platform": "PC (Microsoft Windows)",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [
-      {
-        "language": "English",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Chinese (Simplified)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Japanese",
-        "audio": true,
-        "subtitles": true,
-        "interface": true
-      }
-    ],
-    "similarGames": [
-      {
-        "name": "Muv-Luv Photonflowers*",
-        "genres": [
-          "Adventure",
-          "Visual Novel"
-        ],
-        "rating": 7
-      },
-      {
-        "name": "Shota Kare!",
-        "genres": [
-          "Adventure",
-          "Visual Novel"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Hustle Cat",
-        "genres": [
-          "Adventure",
-          "Indie",
-          "Visual Novel"
-        ],
-        "rating": 8
-      },
-      {
-        "name": "Blossoms Bloom Brightest",
-        "genres": [
-          "Adventure",
-          "Indie",
-          "Visual Novel"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Memory's Dogma Code: 01",
-        "genres": [
-          "Adventure",
-          "Indie",
-          "Visual Novel"
-        ],
-        "rating": 7
-      },
-      {
-        "name": "Harmonia",
-        "genres": [
-          "Adventure",
-          "Visual Novel"
-        ],
-        "rating": 8
-      },
-      {
-        "name": "Taisho x Alice Episode 1",
-        "genres": [
-          "Adventure",
-          "Visual Novel"
-        ],
-        "rating": 8
-      },
-      {
-        "name": "96: Another Story",
-        "genres": [
-          "Indie",
-          "Visual Novel"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Your Dry Delight",
-        "genres": [
-          "Indie",
-          "Visual Novel"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Yaoi Beast Boys",
-        "genres": [
-          "Visual Novel"
-        ],
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": 434691,
-    "slug": "kanade-escape",
-    "title": "Kanade Escape",
-    "url": "https://www.igdb.com/games/kanade-escape",
-    "releaseDate": "2026-12-25",
-    "price": "TBD",
-    "platforms": [
-      "PC"
-    ],
-    "genres": [
-      "Role-playing (RPG)"
-    ],
-    "hype": 0,
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxns.jpg",
-    "color": "coral",
-    "summary": "In this rogue-lite RPG play as Kanade, a magical girl descending into a deadly dungeon to rescue captured villagers. Choose your path, survive traps and fierce enemies, and battle the demon Sisters blocking your way. Will you save them, or be lost below?",
-    "youtubeId": null,
-    "developers": [
-      "Tozicode"
-    ],
-    "publishers": [
-      "Saikey Studios"
-    ],
-    "themes": [
-      "Fantasy"
-    ],
-    "gameModes": [
-      "Single player"
-    ],
-    "playerPerspectives": [],
-    "franchises": [],
-    "collections": [],
-    "engine": [
-      "Godot Engine"
-    ],
-    "alternativeNames": [
-      "奏的逃脱之路",
-      "奏的逃脫之路"
-    ],
-    "releases": [
-      {
-        "date": "Dec 25, 2026",
-        "platform": "PC (Microsoft Windows)",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [
-      {
-        "language": "English",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Japanese",
-        "audio": true,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Korean",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Chinese (Simplified)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Chinese (Traditional)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      }
-    ],
-    "similarGames": [
-      {
-        "name": "Infiltrating a Cult",
-        "genres": [
-          "Role-playing (RPG)"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Phantom Alchemy: Silvia's Dynamic Urban Planning",
-        "genres": [
-          "Role-playing (RPG)",
-          "Adventure"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Magical Girl Konoha",
-        "genres": [
-          "Role-playing (RPG)",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Holy Knight Luviria",
-        "genres": [
-          "Role-playing (RPG)",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 5
-      },
-      {
-        "name": "Nacht-sama is quitting being the demon king!",
-        "genres": [
-          "Role-playing (RPG)",
-          "Adventure"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Goblin Conqueror",
-        "genres": [
-          "Role-playing (RPG)",
-          "Adventure"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Holy Paladin Cynthia",
-        "genres": [
-          "Role-playing (RPG)",
-          "Adventure",
-          "Visual Novel"
-        ],
-        "rating": null
-      },
-      {
-        "name": "The Curse of Kubel",
-        "genres": [
-          "Role-playing (RPG)",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Tina: Swordswoman of the Scarlet Prison",
-        "genres": [
-          "Role-playing (RPG)",
-          "Indie"
-        ],
-        "rating": 7
-      },
-      {
-        "name": "Enishia and the Binding Brand",
-        "genres": [
-          "Role-playing (RPG)",
-          "Adventure"
-        ],
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": 437469,
-    "slug": "a-lot-of-snow",
-    "title": "A Lot of Snow",
-    "url": "https://www.igdb.com/games/a-lot-of-snow",
-    "releaseDate": "2026-12-25",
-    "price": "TBD",
-    "platforms": [
-      "PC"
-    ],
-    "genres": [
-      "Simulator",
-      "Indie"
-    ],
-    "hype": 0,
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0sj.jpg",
-    "color": "purple",
-    "summary": "A Cozy Incremental game about plowing snow from a parking lot.",
-    "youtubeId": null,
-    "developers": [],
-    "publishers": [],
-    "themes": [],
-    "gameModes": [],
-    "playerPerspectives": [
-      "First person"
-    ],
-    "franchises": [],
-    "collections": [],
-    "engine": [],
-    "alternativeNames": [],
-    "releases": [
-      {
-        "date": "Dec 25, 2026",
-        "platform": "PC (Microsoft Windows)",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [
-      {
-        "language": "English",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "French",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Italian",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "German",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Spanish (Spain)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Czech",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Danish",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Dutch",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Finnish",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Chinese (Traditional)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Vietnamese",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Turkish",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Ukrainian",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Hungarian",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Japanese",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Norwegian",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Polish",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Portuguese (Portugal)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Russian",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Swedish",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Portuguese (Brazil)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Arabic",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Chinese (Simplified)",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Korean",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      },
-      {
-        "language": "Thai",
-        "audio": false,
-        "subtitles": true,
-        "interface": true
-      }
-    ],
-    "similarGames": [
-      {
-        "name": "Trader Life Simulator 2",
-        "genres": [
-          "Simulator",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Outside the Blocks",
-        "genres": [
-          "Simulator",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Food Empire",
-        "genres": [
-          "Simulator",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Vivaland",
-        "genres": [
-          "Simulator",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Democratic Socialism Simulator",
-        "genres": [
-          "Simulator",
-          "Indie"
-        ],
-        "rating": 6.9
-      },
-      {
-        "name": "Robin",
-        "genres": [
-          "Simulator",
-          "Indie"
-        ],
-        "rating": 7.8
-      },
-      {
-        "name": "Bloop Reloaded",
-        "genres": [
-          "Simulator",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Better Than Dead",
-        "genres": [
-          "Simulator",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Dead Signal",
-        "genres": [
-          "Simulator",
-          "Indie"
-        ],
-        "rating": 7.9
-      },
-      {
-        "name": "Workshop Simulator",
-        "genres": [
-          "Simulator",
-          "Indie"
-        ],
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": 437965,
-    "slug": "happy-saint-sheol-mouja-shoujo-maya",
-    "title": "Happy Saint Sheol: Mouja Shoujo Maya",
-    "url": "https://www.igdb.com/games/happy-saint-sheol-mouja-shoujo-maya",
-    "releaseDate": "2026-12-25",
-    "price": "TBD",
-    "platforms": [
-      "PC"
-    ],
-    "genres": [
-      "Visual Novel"
-    ],
-    "hype": 0,
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe198.jpg",
-    "color": "amber",
-    "summary": "A comedy-focused spinoff to Happy Saint Sheol.",
-    "youtubeId": null,
-    "developers": [],
-    "publishers": [],
-    "themes": [
-      "Comedy"
-    ],
-    "gameModes": [
-      "Single player"
-    ],
-    "playerPerspectives": [
-      "Text"
-    ],
-    "franchises": [],
-    "collections": [],
-    "engine": [],
-    "alternativeNames": [],
-    "releases": [
-      {
-        "date": "Dec 25, 2026",
-        "platform": "PC (Microsoft Windows)",
-        "region": "Worldwide"
-      },
-      {
-        "date": "Dec 25, 2026",
-        "platform": "Mac",
-        "region": "Worldwide"
-      }
-    ],
-    "websites": [],
-    "ageRatings": [],
-    "languageSupports": [],
-    "similarGames": []
-  },
-  {
     "id": 400286,
     "slug": "plobania-47-slash-b",
     "title": "Plobania 47/B",
@@ -1683,7 +17,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc0cy.jpg",
-    "color": "pink",
+    "color": "teal",
     "summary": "Immortality is not a blessing, it is a burden. As Milton Clarke, you work at the 47/B Mandatory Sleep Hospital, review documents, surf the internet, and decide who will no longer exist. You don’t kill anyone. You only “put them to sleep.” The rules are clear. Every decision has consequences.",
     "youtubeId": null,
     "developers": [
@@ -1871,7 +205,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5gd.jpg",
-    "color": "blue",
+    "color": "coral",
     "summary": "“If you are not loved, you won’t survive—” A girl slowly turning into a monster, and the “Metrica” who hunt her. A survival otome game where you waver between reason and instinct.",
     "youtubeId": null,
     "developers": [
@@ -2018,7 +352,7 @@
     "genres": [],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod6fg.jpg",
-    "color": "teal",
+    "color": "purple",
     "summary": "A minimalist incremental fishing game about mastering the sea. Time your strikes, chain perfect hits, build your boat, and design powerful trophy loadouts to survive increasingly chaotic runs.",
     "youtubeId": null,
     "developers": [
@@ -2305,7 +639,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codhru.jpg",
-    "color": "coral",
+    "color": "amber",
     "summary": "Break the cycle and find new love, or embrace your handsome (but creepy) Yandere soulmate in this horror romance visual novel.",
     "youtubeId": null,
     "developers": [
@@ -2456,7 +790,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyqj.jpg",
-    "color": "purple",
+    "color": "pink",
     "summary": "Clean the dishes and you can go home, just a 100,000 dishes.",
     "youtubeId": null,
     "developers": [
@@ -2654,7 +988,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzli.jpg",
-    "color": "amber",
+    "color": "blue",
     "summary": "Eudia of the Sky City is a role-playing game where you play as Eudia, a girl created to serve as the \"Unifier\" of the planet Kunepas. To save the planet from the brink of destruction, she sets out on an adventure across six dimensions. Examine the stone monuments hidden in dungeons to learn new skills. Talk to Telos to strengthen certain abilities. Gear up at shops and gain an edge on your adventure.",
     "youtubeId": null,
     "developers": [],
@@ -2726,7 +1060,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzlp.jpg",
-    "color": "pink",
+    "color": "teal",
     "summary": "Late 1990s. A snowbound old factory dormitory stands just 8 hours from demolition. Returning with only your father's old hand-crank flashlight, step through frozen corridors and memories to piece together a forgotten night from 20 years ago.",
     "youtubeId": null,
     "developers": [],
@@ -2907,7 +1241,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1ar.jpg",
-    "color": "blue",
+    "color": "coral",
     "summary": "Mutant Farm is a first-person farming and survival game for 1–4 players that combines agriculture, base building, and competitive multiplayer gameplay.\n\nDuring the day, players grow vegetables, sell their harvest, expand their farms, and build defenses. They can also turn their crops into mutant creatures and secretly send them to attack rival farms at night.\n\nPlayers can sabotage each other's farms, steal chickens, and harvest their opponents' crops while protecting their own windmills from waves of mutant vegetables. The last farm standing wins.",
     "youtubeId": null,
     "developers": [],
@@ -3028,7 +1362,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocniy.jpg",
-    "color": "teal",
+    "color": "purple",
     "summary": "Delivery Survivors is a survivor-like action roguelite game. Gather powerful relics and weapons, level up your character, create unique builds and slaughter your way through endless minions and bosses in the dungeon.",
     "youtubeId": null,
     "developers": [],
@@ -3223,7 +1557,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coco76.jpg",
-    "color": "coral",
+    "color": "amber",
     "summary": "In this Roguelike deckbuilder, arrange rooms for eccentric animal guests under overbooking pressure to meet KPIs. Upgrade rooms with furniture, and squeeze in your freeloading Panda Manager at peak capacity.",
     "youtubeId": null,
     "developers": [
@@ -3434,7 +1768,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs13.jpg",
-    "color": "purple",
+    "color": "pink",
     "summary": "Team up with friends in this 1-4 player co-op survival game. Build a massive mobile base, automate your production, and terraform a dead red desert into a lush green world. Craft weapons to survive nightly skeleton attacks and uncover the dark mystery of the lost 14th team.",
     "youtubeId": null,
     "developers": [],
@@ -3706,7 +2040,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctez.jpg",
-    "color": "amber",
+    "color": "blue",
     "summary": "3-Match Puzzle × Human Observation × Horror Novel Recycle Shop ECO is a binary art style 3-match puzzle and horror novel game. Fulfill customers' requests, gather information about them, and explore a hidden world of horror.",
     "youtubeId": null,
     "developers": [],
@@ -3867,7 +2201,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfad.jpg",
-    "color": "pink",
+    "color": "teal",
     "summary": "A simple, fast-paced versus party game starring Fang the bunny and friends. Bonk with a hammer or block with a helmet. One hit wins a round. First to five wins a match. Play side by side on one PC, or online. There's a story mode and CPU battles for solo players.",
     "youtubeId": null,
     "developers": [],
@@ -3944,7 +2278,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codkqi.jpg",
-    "color": "blue",
+    "color": "coral",
     "summary": "A cozy first-person game based on an old fable from 1522: a father sends his son out to dig over a huge field, and all he has is a teaspoon. Little by little you earn better tools (fork, trowel, spade and hoe), hire helpers from the village, plough with ox teams and later steam engines, and plant tulips, sunflowers and lupins until the whole land is in bloom. There is no time pressure and no way to lose. In the evening the father sits on the bench and tells stories, and there are animals to pet, fables to find and a chicken race to bet on.",
     "youtubeId": null,
     "developers": [],
@@ -4084,7 +2418,7 @@
     ],
     "hype": 1,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyek.jpg",
-    "color": "teal",
+    "color": "purple",
     "summary": "One mosquito ruined your night. The other trillions are about to pay. Go from swatting mosquitoes by hand to blasting massive swarms with ridiculous weapons and building automated death traps. Wipe out every mosquito on Earth in this first-person incremental game for 1–4 players.",
     "youtubeId": null,
     "developers": [
@@ -4330,7 +2664,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzce.jpg",
-    "color": "coral",
+    "color": "amber",
     "summary": "Control a clumsy 4-ton elephant one leg at a time across wild, trap-filled maps. Break something or slip up, and you start over! Go solo across 12 storeys, or jump into chaotic 4-player online Races, Capture the Flag, and Shared Elephant co-op with built-in proximity voice chat.",
     "youtubeId": null,
     "developers": [
@@ -4627,7 +2961,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codz75.jpg",
-    "color": "purple",
+    "color": "pink",
     "summary": "Big Brawl is a party fighting game for up to 20 players. In team and free-for-all matches, players break apart arenas, throw debris and knock opponents off the map. Dealing damage fills an ascension meter that unlocks flight, stronger attacks and the ability to pick up and throw rivals. The game features more than 40 maps and an offline practice mode against bots.",
     "youtubeId": null,
     "developers": [
@@ -4813,12 +3147,287 @@
         "rating": 7.8
       },
       {
-        "name": "Goonya Fighter",
+        "name": "WWE SmackDown vs. Raw 2007",
         "genres": [
           "Fighting",
+          "Sport"
+        ],
+        "rating": 7.3
+      }
+    ]
+  },
+  {
+    "id": 436526,
+    "slug": "thats-against-company-policy",
+    "title": "That’s Against Company Policy",
+    "url": "https://www.igdb.com/games/thats-against-company-policy",
+    "releaseDate": "2026-12-29",
+    "price": "TBD",
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "Visual Novel"
+    ],
+    "hype": 0,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzr1.jpg",
+    "color": "blue",
+    "summary": null,
+    "youtubeId": null,
+    "developers": [
+      "Waving"
+    ],
+    "publishers": [],
+    "themes": [
+      "Erotic",
+      "Romance"
+    ],
+    "gameModes": [
+      "Single player"
+    ],
+    "playerPerspectives": [
+      "Text"
+    ],
+    "franchises": [],
+    "collections": [],
+    "engine": [],
+    "alternativeNames": [],
+    "releases": [
+      {
+        "date": "Dec 29, 2026",
+        "platform": "PC (Microsoft Windows)",
+        "region": "Worldwide"
+      }
+    ],
+    "websites": [],
+    "ageRatings": [],
+    "languageSupports": [],
+    "similarGames": [
+      {
+        "name": "Your Boyfriend",
+        "genres": [
+          "Simulator",
+          "Indie",
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Starless: Nymphomaniacs' Paradise",
+        "genres": [
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "My Dear Frankenstein",
+        "genres": [
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Albatross Koukairoku",
+        "genres": [
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Sleepover",
+        "genres": [
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Double Homework",
+        "genres": [
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "My Trainer is a Futanari",
+        "genres": [
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Shota Kare!",
+        "genres": [
+          "Adventure",
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Sakura Knight",
+        "genres": [
+          "Simulator",
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Itoshi no My Master",
+        "genres": [
+          "Visual Novel"
+        ],
+        "rating": null
+      }
+    ]
+  },
+  {
+    "id": 438298,
+    "slug": "queue-crew-a-co-op-theme-park-game",
+    "title": "Queue Crew: A Co-op Theme Park Game",
+    "url": "https://www.igdb.com/games/queue-crew-a-co-op-theme-park-game",
+    "releaseDate": "2026-12-29",
+    "price": "TBD",
+    "platforms": [
+      "PC",
+      "PS5"
+    ],
+    "genres": [
+      "Simulator",
+      "Strategy",
+      "Indie"
+    ],
+    "hype": 0,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1pn.jpg",
+    "color": "teal",
+    "summary": "Local co-op theme park management for 1 to 4 players, fully playable solo. Sell tickets at the window, jump into the ride booths to make them run faster, collect the coins that pile up next to each ride and spend the takings on new rides, stalls and workers. The park starts as a dark empty lot with a second-hand carousel and grows zone by zone, with a megacoaster waiting at the far end.",
+    "youtubeId": null,
+    "developers": [
+      "Pigeon-G"
+    ],
+    "publishers": [
+      "Pigeon-G"
+    ],
+    "themes": [
+      "Business"
+    ],
+    "gameModes": [
+      "Single player",
+      "Multiplayer",
+      "Co-operative",
+      "Split screen"
+    ],
+    "playerPerspectives": [],
+    "franchises": [],
+    "collections": [],
+    "engine": [],
+    "alternativeNames": [],
+    "releases": [
+      {
+        "date": "Dec 29, 2026",
+        "platform": "PC (Microsoft Windows)",
+        "region": "Worldwide"
+      },
+      {
+        "date": "Jan 12, 2027",
+        "platform": "PlayStation 5",
+        "region": "Worldwide"
+      }
+    ],
+    "websites": [],
+    "ageRatings": [],
+    "languageSupports": [],
+    "similarGames": [
+      {
+        "name": "Software Inc.",
+        "genres": [
+          "Simulator",
+          "Strategy",
+          "Indie"
+        ],
+        "rating": 7.9
+      },
+      {
+        "name": "Sapiens",
+        "genres": [
+          "Simulator",
+          "Strategy",
           "Indie"
         ],
         "rating": null
+      },
+      {
+        "name": "Supermarket Simulator",
+        "genres": [
+          "Simulator",
+          "Strategy",
+          "Indie"
+        ],
+        "rating": 6.4
+      },
+      {
+        "name": "Go-Go Town!",
+        "genres": [
+          "Simulator",
+          "Strategy",
+          "Indie"
+        ],
+        "rating": 6.5
+      },
+      {
+        "name": "Mashinky",
+        "genres": [
+          "Simulator",
+          "Strategy",
+          "Indie"
+        ],
+        "rating": 8.9
+      },
+      {
+        "name": "Cosmoteer: Starship Architect & Commander",
+        "genres": [
+          "Real Time Strategy (RTS)",
+          "Simulator",
+          "Strategy",
+          "Indie"
+        ],
+        "rating": 7.2
+      },
+      {
+        "name": "Cook Serve Forever",
+        "genres": [
+          "Simulator",
+          "Strategy",
+          "Indie",
+          "Arcade"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Train Valley World",
+        "genres": [
+          "Puzzle",
+          "Simulator",
+          "Strategy",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Railroad Corporation",
+        "genres": [
+          "Simulator",
+          "Strategy",
+          "Indie"
+        ],
+        "rating": 6
+      },
+      {
+        "name": "Good Company",
+        "genres": [
+          "Simulator",
+          "Strategy",
+          "Indie"
+        ],
+        "rating": 5.6
       }
     ]
   },
@@ -4841,7 +3450,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaocp.jpg",
-    "color": "amber",
+    "color": "coral",
     "summary": "Tiara is an exploration-focused narrative game where you play through a number of days (and dream through a number of nights) to uncover the story of Tiara's life.\n\nThe game takes place over an eventful month after Tiara has decided not to pursue the life her father wants from her any longer.\n\nAs you play through the days you'll encounter strange situations and surreal dreams with many mysteries to work out. Each day involves exploring a number of environments, interacting with characters, and working out game mechanics. These explorations will help you understand what occurred during this month of Tiara's life.",
     "youtubeId": null,
     "developers": [
@@ -5018,7 +3627,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coapqu.jpg",
-    "color": "pink",
+    "color": "purple",
     "summary": "Unload trains, sort and package shipments, and keep the yard efficient. In Train Cargo Simulator, your performance keeps the company running and that's exactly how it should be.",
     "youtubeId": null,
     "developers": [],
@@ -5241,7 +3850,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocir8.jpg",
-    "color": "blue",
+    "color": "amber",
     "summary": "Tactical roguelike deckbuilder: play solo or in online co-op with up to 4 players. Choose your character, level up your class, collect and play cards to attack, defend, heal, summon allies, place traps, and alter the terrain in turn-based isometric battles to overthrow a tyrant king.",
     "youtubeId": null,
     "developers": [
@@ -5459,7 +4068,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockxh.jpg",
-    "color": "teal",
+    "color": "pink",
     "summary": "Chess of the Hidden Gates fuses roguelike deckbuilding with the footwork of Chinese chess—every card in your hand is a move, and every move decides who gets taken. The world is a board; everything is a piece. Outmaneuver ancient spirits square by square: victory takes more than raw power—it takes position. The battle of Zhuolu never ended; its endgame lies locked behind the Eight Gates, and you are the last player to enter.",
     "youtubeId": null,
     "developers": [
@@ -5685,7 +4294,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9mr.jpg",
-    "color": "coral",
+    "color": "blue",
     "summary": "Crystal Surge is a top-down extraction shooter with roguelite elements. Scavenge ruins, combine gear and random blessings, plan routes and deploy turrets. Fight with guns and powers, then extract to trade loot and grow stronger. Leave now or face a boss? Die and lose everything you carry.",
     "youtubeId": null,
     "developers": [
@@ -5908,7 +4517,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpi7.jpg",
-    "color": "purple",
+    "color": "teal",
     "summary": "Border of Rain is a visual novel in the body horror/sovietpunk genre by developers from exUSSR.",
     "youtubeId": null,
     "developers": [],
@@ -5953,7 +4562,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codtfp.jpg",
-    "color": "amber",
+    "color": "coral",
     "summary": "A chaotic 14 player first-person bird hunt. Blast incoming flocks, send your dogs to retrieve, earn cash for better gear, and chase golden ducks and a flying rainbow unicorn. Friendly fire is optional. Trusting your friends isn't.",
     "youtubeId": null,
     "developers": [
@@ -6178,7 +4787,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codweb.jpg",
-    "color": "pink",
+    "color": "purple",
     "summary": "Your pencil is your only weapon. Draw a shape, let it drop, and watch physics decide your fate. Will it roll straight into the finish... or bounce into the lava and explode into a hundred pieces? There is only one way to find out.",
     "youtubeId": null,
     "developers": [
@@ -6317,9 +4926,9 @@
     "genres": [
       "Fighting"
     ],
-    "hype": 1,
+    "hype": 2,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzqe.jpg",
-    "color": "blue",
+    "color": "amber",
     "summary": "One morning, Reimu wakes up absolutely ripped. Out in the shrine courtyard, Marisa is already working up a sweat. All of Gensokyo has caught the fitness bug.\n\nThere’s only one way to settle this incident. With your fists. In Touhou Niku Danmaku, familiar faces go head-to-head with powerful new physiques and their signature spells.",
     "youtubeId": null,
     "developers": [],
@@ -6438,7 +5047,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzxs.jpg",
-    "color": "teal",
+    "color": "pink",
     "summary": null,
     "youtubeId": null,
     "developers": [
