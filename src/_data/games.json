@@ -33,7 +33,9 @@
     "playerPerspectives": [],
     "franchises": [],
     "collections": [],
-    "engine": [],
+    "engine": [
+      "Unity"
+    ],
     "alternativeNames": [],
     "releases": [
       {
@@ -96,13 +98,14 @@
     ],
     "similarGames": [
       {
-        "name": "Tech Support: Error Unknown",
+        "name": "Macdows 95",
         "genres": [
+          "Puzzle",
           "Simulator",
           "Adventure",
           "Indie"
         ],
-        "rating": 6
+        "rating": 7
       },
       {
         "name": "Fireboy & Watergirl in the Forest Temple",
@@ -115,25 +118,18 @@
         "rating": 7.9
       },
       {
-        "name": "Internet Cafe Simulator",
+        "name": "The Pirate Queen: With Lucy Liu",
         "genres": [
+          "Puzzle",
           "Simulator",
+          "Strategy",
           "Adventure",
           "Indie"
         ],
-        "rating": 6.9
+        "rating": null
       },
       {
-        "name": "Neyasnoe",
-        "genres": [
-          "Simulator",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 8.2
-      },
-      {
-        "name": "Meridian 157: Chapter 1",
+        "name": "Pocket Watch",
         "genres": [
           "Puzzle",
           "Adventure",
@@ -142,49 +138,61 @@
         "rating": null
       },
       {
-        "name": "One Dreamer",
-        "genres": [
-          "Puzzle",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": null
-      },
-      {
-        "name": "Macdows 95",
+        "name": "Nauticrawl",
         "genres": [
           "Puzzle",
           "Simulator",
+          "Strategy",
           "Adventure",
-          "Indie"
-        ],
-        "rating": 7
-      },
-      {
-        "name": "Désiré",
-        "genres": [
-          "Puzzle",
-          "Adventure",
-          "Indie"
-        ],
-        "rating": 5.9
-      },
-      {
-        "name": "Cube Escape: The Lake",
-        "genres": [
-          "Puzzle",
-          "Adventure"
-        ],
-        "rating": 7
-      },
-      {
-        "name": "Silicon Zeroes",
-        "genres": [
-          "Puzzle",
-          "Simulator",
           "Indie"
         ],
         "rating": 8
+      },
+      {
+        "name": "Tech Support: Error Unknown",
+        "genres": [
+          "Simulator",
+          "Adventure",
+          "Indie"
+        ],
+        "rating": 6
+      },
+      {
+        "name": "Pyramida",
+        "genres": [
+          "Simulator",
+          "Strategy",
+          "Adventure",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Swappy World",
+        "genres": [
+          "Simulator",
+          "Strategy",
+          "Adventure",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Maid In Wonderland",
+        "genres": [
+          "Adventure",
+          "Indie"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Tribes of the Ridge",
+        "genres": [
+          "Simulator",
+          "Strategy",
+          "Indie"
+        ],
+        "rating": null
       }
     ]
   },
@@ -225,7 +233,9 @@
     ],
     "franchises": [],
     "collections": [],
-    "engine": [],
+    "engine": [
+      "Unity"
+    ],
     "alternativeNames": [
       "森蒂·梅特里卡"
     ],
@@ -278,9 +288,26 @@
         "rating": 7
       },
       {
+        "name": "A Date with Death",
+        "genres": [
+          "Simulator",
+          "Indie",
+          "Visual Novel"
+        ],
+        "rating": 8.5
+      },
+      {
         "name": "Magical Otoge Iris",
         "genres": [
           "Simulator",
+          "Adventure",
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Collar x Malice: Unlimited",
+        "genres": [
           "Adventure",
           "Visual Novel"
         ],
@@ -304,38 +331,20 @@
         "rating": null
       },
       {
-        "name": "Collar x Malice: Unlimited",
-        "genres": [
-          "Adventure",
-          "Visual Novel"
-        ],
-        "rating": null
-      },
-      {
-        "name": "A Date with Death",
-        "genres": [
-          "Simulator",
-          "Indie",
-          "Visual Novel"
-        ],
-        "rating": 8.5
-      },
-      {
-        "name": "Birushana: Rising Flower of Genpei",
-        "genres": [
-          "Simulator",
-          "Adventure",
-          "Visual Novel"
-        ],
-        "rating": null
-      },
-      {
         "name": "Steam Prison",
         "genres": [
           "Adventure",
           "Visual Novel"
         ],
         "rating": 7
+      },
+      {
+        "name": "Code: Realize - Future Blessings",
+        "genres": [
+          "Adventure",
+          "Visual Novel"
+        ],
+        "rating": null
       }
     ]
   },
@@ -542,7 +551,7 @@
           "Simulator",
           "Strategy"
         ],
-        "rating": null
+        "rating": 5
       },
       {
         "name": "Tribes of the Ridge",
@@ -1346,6 +1355,139 @@
     "similarGames": []
   },
   {
+    "id": 438599,
+    "slug": "suno-memo-snowmelt-memory",
+    "title": "Suno Memo: Snowmelt Memory",
+    "url": "https://www.igdb.com/games/suno-memo-snowmelt-memory",
+    "releaseDate": "2026-12-28",
+    "price": "TBD",
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "Indie",
+      "Visual Novel"
+    ],
+    "hype": 0,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe22k.jpg",
+    "color": "purple",
+    "summary": null,
+    "youtubeId": null,
+    "developers": [
+      "Tanabata Planet"
+    ],
+    "publishers": [
+      "Tanabata Planet"
+    ],
+    "themes": [],
+    "gameModes": [
+      "Single player"
+    ],
+    "playerPerspectives": [
+      "Text"
+    ],
+    "franchises": [],
+    "collections": [],
+    "engine": [],
+    "alternativeNames": [],
+    "releases": [
+      {
+        "date": "Dec 28, 2026",
+        "platform": "PC (Microsoft Windows)",
+        "region": "Worldwide"
+      }
+    ],
+    "websites": [],
+    "ageRatings": [],
+    "languageSupports": [],
+    "similarGames": [
+      {
+        "name": "She Vomited Guns",
+        "genres": [
+          "Indie",
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "The World is Binary: Why Love is the Answer",
+        "genres": [
+          "Indie",
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Spare Parts: Episode 1",
+        "genres": [
+          "Indie",
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "My Name is You and it's the only unusual thing in my life",
+        "genres": [
+          "Indie",
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Drinks With Abbey",
+        "genres": [
+          "Indie",
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Saint Slaughter X Days",
+        "genres": [
+          "Indie",
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Schrödinger's Call",
+        "genres": [
+          "Adventure",
+          "Indie",
+          "Visual Novel"
+        ],
+        "rating": null
+      },
+      {
+        "name": "Milk Outside a Bag of Milk Outside a Bag of Milk",
+        "genres": [
+          "Adventure",
+          "Indie",
+          "Visual Novel"
+        ],
+        "rating": 7.8
+      },
+      {
+        "name": "Your Turn to Die: Death Game by Majority",
+        "genres": [
+          "Adventure",
+          "Indie",
+          "Visual Novel"
+        ],
+        "rating": 9
+      },
+      {
+        "name": "Memory's Dogma Code: 01",
+        "genres": [
+          "Adventure",
+          "Indie",
+          "Visual Novel"
+        ],
+        "rating": 7
+      }
+    ]
+  },
+  {
     "id": 412913,
     "slug": "delivery-survivors",
     "title": "Delivery Survivors",
@@ -1362,7 +1504,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocniy.jpg",
-    "color": "purple",
+    "color": "amber",
     "summary": "Delivery Survivors is a survivor-like action roguelite game. Gather powerful relics and weapons, level up your character, create unique builds and slaughter your way through endless minions and bosses in the dungeon.",
     "youtubeId": null,
     "developers": [],
@@ -1376,7 +1518,9 @@
     "playerPerspectives": [],
     "franchises": [],
     "collections": [],
-    "engine": [],
+    "engine": [
+      "Unity"
+    ],
     "alternativeNames": [],
     "releases": [
       {
@@ -1557,7 +1701,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coco76.jpg",
-    "color": "amber",
+    "color": "pink",
     "summary": "In this Roguelike deckbuilder, arrange rooms for eccentric animal guests under overbooking pressure to meet KPIs. Upgrade rooms with furniture, and squeeze in your freeloading Panda Manager at peak capacity.",
     "youtubeId": null,
     "developers": [
@@ -1768,7 +1912,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs13.jpg",
-    "color": "pink",
+    "color": "blue",
     "summary": "Team up with friends in this 1-4 player co-op survival game. Build a massive mobile base, automate your production, and terraform a dead red desert into a lush green world. Craft weapons to survive nightly skeleton attacks and uncover the dark mystery of the lost 14th team.",
     "youtubeId": null,
     "developers": [],
@@ -2040,7 +2184,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctez.jpg",
-    "color": "blue",
+    "color": "teal",
     "summary": "3-Match Puzzle × Human Observation × Horror Novel Recycle Shop ECO is a binary art style 3-match puzzle and horror novel game. Fulfill customers' requests, gather information about them, and explore a hidden world of horror.",
     "youtubeId": null,
     "developers": [],
@@ -2201,7 +2345,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfad.jpg",
-    "color": "teal",
+    "color": "coral",
     "summary": "A simple, fast-paced versus party game starring Fang the bunny and friends. Bonk with a hammer or block with a helmet. One hit wins a round. First to five wins a match. Play side by side on one PC, or online. There's a story mode and CPU battles for solo players.",
     "youtubeId": null,
     "developers": [],
@@ -2278,7 +2422,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codkqi.jpg",
-    "color": "coral",
+    "color": "purple",
     "summary": "A cozy first-person game based on an old fable from 1522: a father sends his son out to dig over a huge field, and all he has is a teaspoon. Little by little you earn better tools (fork, trowel, spade and hoe), hire helpers from the village, plough with ox teams and later steam engines, and plant tulips, sunflowers and lupins until the whole land is in bloom. There is no time pressure and no way to lose. In the evening the father sits on the bench and tells stories, and there are animals to pet, fables to find and a chicken race to bet on.",
     "youtubeId": null,
     "developers": [],
@@ -2292,7 +2436,9 @@
     ],
     "franchises": [],
     "collections": [],
-    "engine": [],
+    "engine": [
+      "Godot Engine"
+    ],
     "alternativeNames": [],
     "releases": [
       {
@@ -2418,7 +2564,7 @@
     ],
     "hype": 1,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyek.jpg",
-    "color": "purple",
+    "color": "amber",
     "summary": "One mosquito ruined your night. The other trillions are about to pay. Go from swatting mosquitoes by hand to blasting massive swarms with ridiculous weapons and building automated death traps. Wipe out every mosquito on Earth in this first-person incremental game for 1–4 players.",
     "youtubeId": null,
     "developers": [
@@ -2430,6 +2576,7 @@
     "themes": [],
     "gameModes": [
       "Single player",
+      "Multiplayer",
       "Co-operative"
     ],
     "playerPerspectives": [
@@ -2664,7 +2811,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzce.jpg",
-    "color": "amber",
+    "color": "pink",
     "summary": "Control a clumsy 4-ton elephant one leg at a time across wild, trap-filled maps. Break something or slip up, and you start over! Go solo across 12 storeys, or jump into chaotic 4-player online Races, Capture the Flag, and Shared Elephant co-op with built-in proximity voice chat.",
     "youtubeId": null,
     "developers": [
@@ -2961,7 +3108,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codz75.jpg",
-    "color": "pink",
+    "color": "blue",
     "summary": "Big Brawl is a party fighting game for up to 20 players. In team and free-for-all matches, players break apart arenas, throw debris and knock opponents off the map. Dealing damage fills an ascension meter that unlocks flight, stronger attacks and the ability to pick up and throw rivals. The game features more than 40 maps and an offline practice mode against bots.",
     "youtubeId": null,
     "developers": [
@@ -3171,7 +3318,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzr1.jpg",
-    "color": "blue",
+    "color": "teal",
     "summary": null,
     "youtubeId": null,
     "developers": [
@@ -3297,7 +3444,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1pn.jpg",
-    "color": "teal",
+    "color": "coral",
     "summary": "Local co-op theme park management for 1 to 4 players, fully playable solo. Sell tickets at the window, jump into the ride booths to make them run faster, collect the coins that pile up next to each ride and spend the takings on new rides, stalls and workers. The park starts as a dark empty lot with a second-hand carousel and grows zone by zone, with a megacoaster waiting at the far end.",
     "youtubeId": null,
     "developers": [
@@ -3450,7 +3597,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaocp.jpg",
-    "color": "coral",
+    "color": "purple",
     "summary": "Tiara is an exploration-focused narrative game where you play through a number of days (and dream through a number of nights) to uncover the story of Tiara's life.\n\nThe game takes place over an eventful month after Tiara has decided not to pursue the life her father wants from her any longer.\n\nAs you play through the days you'll encounter strange situations and surreal dreams with many mysteries to work out. Each day involves exploring a number of environments, interacting with characters, and working out game mechanics. These explorations will help you understand what occurred during this month of Tiara's life.",
     "youtubeId": null,
     "developers": [
@@ -3627,7 +3774,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coapqu.jpg",
-    "color": "purple",
+    "color": "amber",
     "summary": "Unload trains, sort and package shipments, and keep the yard efficient. In Train Cargo Simulator, your performance keeps the company running and that's exactly how it should be.",
     "youtubeId": null,
     "developers": [],
@@ -3850,7 +3997,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocir8.jpg",
-    "color": "amber",
+    "color": "pink",
     "summary": "Tactical roguelike deckbuilder: play solo or in online co-op with up to 4 players. Choose your character, level up your class, collect and play cards to attack, defend, heal, summon allies, place traps, and alter the terrain in turn-based isometric battles to overthrow a tyrant king.",
     "youtubeId": null,
     "developers": [
@@ -4068,7 +4215,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockxh.jpg",
-    "color": "pink",
+    "color": "blue",
     "summary": "Chess of the Hidden Gates fuses roguelike deckbuilding with the footwork of Chinese chess—every card in your hand is a move, and every move decides who gets taken. The world is a board; everything is a piece. Outmaneuver ancient spirits square by square: victory takes more than raw power—it takes position. The battle of Zhuolu never ended; its endgame lies locked behind the Eight Gates, and you are the last player to enter.",
     "youtubeId": null,
     "developers": [
@@ -4294,7 +4441,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9mr.jpg",
-    "color": "blue",
+    "color": "teal",
     "summary": "Crystal Surge is a top-down extraction shooter with roguelite elements. Scavenge ruins, combine gear and random blessings, plan routes and deploy turrets. Fight with guns and powers, then extract to trade loot and grow stronger. Leave now or face a boss? Die and lose everything you carry.",
     "youtubeId": null,
     "developers": [
@@ -4517,7 +4664,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpi7.jpg",
-    "color": "teal",
+    "color": "coral",
     "summary": "Border of Rain is a visual novel in the body horror/sovietpunk genre by developers from exUSSR.",
     "youtubeId": null,
     "developers": [],
@@ -4562,7 +4709,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codtfp.jpg",
-    "color": "coral",
+    "color": "purple",
     "summary": "A chaotic 14 player first-person bird hunt. Blast incoming flocks, send your dogs to retrieve, earn cash for better gear, and chase golden ducks and a flying rainbow unicorn. Friendly fire is optional. Trusting your friends isn't.",
     "youtubeId": null,
     "developers": [
@@ -4787,7 +4934,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codweb.jpg",
-    "color": "purple",
+    "color": "amber",
     "summary": "Your pencil is your only weapon. Draw a shape, let it drop, and watch physics decide your fate. Will it roll straight into the finish... or bounce into the lava and explode into a hundred pieces? There is only one way to find out.",
     "youtubeId": null,
     "developers": [
@@ -4928,7 +5075,7 @@
     ],
     "hype": 2,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzqe.jpg",
-    "color": "amber",
+    "color": "pink",
     "summary": "One morning, Reimu wakes up absolutely ripped. Out in the shrine courtyard, Marisa is already working up a sweat. All of Gensokyo has caught the fitness bug.\n\nThere’s only one way to settle this incident. With your fists. In Touhou Niku Danmaku, familiar faces go head-to-head with powerful new physiques and their signature spells.",
     "youtubeId": null,
     "developers": [],
@@ -5047,7 +5194,7 @@
     ],
     "hype": 0,
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzxs.jpg",
-    "color": "pink",
+    "color": "blue",
     "summary": null,
     "youtubeId": null,
     "developers": [
@@ -5056,6 +5203,50 @@
     "publishers": [
       "Bungeibu"
     ],
+    "themes": [],
+    "gameModes": [
+      "Single player"
+    ],
+    "playerPerspectives": [
+      "Text"
+    ],
+    "franchises": [],
+    "collections": [],
+    "engine": [],
+    "alternativeNames": [],
+    "releases": [
+      {
+        "date": "Dec 30, 2026",
+        "platform": "PC (Microsoft Windows)",
+        "region": "Worldwide"
+      }
+    ],
+    "websites": [],
+    "ageRatings": [],
+    "languageSupports": [],
+    "similarGames": []
+  },
+  {
+    "id": 438598,
+    "slug": "hoshi-toki-no-tenmon-bu-maboroshi-no-ryuuseigun",
+    "title": "Hoshi Toki no Tenmon-bu: Maboroshi no Ryuuseigun",
+    "url": "https://www.igdb.com/games/hoshi-toki-no-tenmon-bu-maboroshi-no-ryuuseigun",
+    "releaseDate": "2026-12-30",
+    "price": "TBD",
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "Indie",
+      "Visual Novel"
+    ],
+    "hype": 0,
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe22j.jpg",
+    "color": "teal",
+    "summary": null,
+    "youtubeId": null,
+    "developers": [],
+    "publishers": [],
     "themes": [],
     "gameModes": [
       "Single player"
